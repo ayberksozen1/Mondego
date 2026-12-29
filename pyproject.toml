@@ -69,7 +69,8 @@ version = {attr = "yard_sim.__version__"}
 target-version = "py311"
 line-length = 120
 src = ["src", "tests", "experiments"]
-extend-exclude = ["dist"]
+# CI compares the generated standalone with a fresh build. The launcher in src/ is linted.
+extend-exclude = ["dist", "./mondego.py"]
 
 [tool.ruff.format]
 # Single quotes are the house style; docstrings keep double quotes.

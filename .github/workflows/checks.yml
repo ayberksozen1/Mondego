@@ -20,6 +20,10 @@ jobs:
       - run: python -m pip install -r requirements-dev.txt
       - run: ruff check .
       - run: ruff format --check .
+      - name: Verify the standalone matches the source
+        run: |
+          python build.py --output "$RUNNER_TEMP/mondego.py"
+          cmp mondego.py "$RUNNER_TEMP/mondego.py"
 
   rules:
     name: rules (Python ${{ matrix.python }})
