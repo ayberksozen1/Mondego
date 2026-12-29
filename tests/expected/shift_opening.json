@@ -1,0 +1,125 @@
+{
+  "booked_shift": "economy",
+  "days": [
+    {
+      "cash": 6174488.69,
+      "crane_hours": 6,
+      "day": 329,
+      "project_wages": 592.0,
+      "state_sha256": "6f48f9b80ebce34f1e2189b972b44febcf600967f4bc77b2f051f1d744aab708",
+      "tide": "ebb",
+      "weather": "partly_cloudy",
+      "work_hours": 18.0
+    },
+    {
+      "cash": 6167720.32,
+      "crane_hours": 10,
+      "day": 330,
+      "project_wages": 1007.0,
+      "state_sha256": "6ad0c758adb40d83f63317b6dfadc5df9c734b07a0815f8363da94e77a62b504",
+      "tide": "ebb",
+      "weather": "strong_winds",
+      "work_hours": 30.0
+    },
+    {
+      "cash": 6160951.95,
+      "crane_hours": 10,
+      "day": 331,
+      "project_wages": 1007.0,
+      "state_sha256": "8df3faf0407f00e5e3cb2798f32fd2e7f9885b62a05137e436cad23a74450533",
+      "tide": "ebb",
+      "weather": "clear",
+      "work_hours": 30.0
+    },
+    {
+      "cash": 6154063.58,
+      "crane_hours": 10,
+      "day": 332,
+      "project_wages": 1007.0,
+      "state_sha256": "e8ebb577e97334c39bb2c8d61832004fe0f086a1a867c906d68383d0c1b807ca",
+      "tide": "ebb",
+      "weather": "light_rain",
+      "work_hours": 21.0
+    },
+    {
+      "cash": 6147295.21,
+      "crane_hours": 10,
+      "day": 333,
+      "project_wages": 1007.0,
+      "state_sha256": "650db11eaa2bc1568f9cd8800679c24857f4b36a369da803f7c93729a1ee1dbf",
+      "tide": "flood",
+      "weather": "partly_cloudy",
+      "work_hours": 30.0
+    },
+    {
+      "cash": 6140526.84,
+      "crane_hours": 10,
+      "day": 334,
+      "project_wages": 1007.0,
+      "state_sha256": "296cba885b598cc1edd1015cb7cf4999282b52baa3e1316498fd941291c0765d",
+      "tide": "flood",
+      "weather": "strong_winds",
+      "work_hours": 30.0
+    },
+    {
+      "cash": 6133758.35,
+      "crane_hours": 10,
+      "day": 335,
+      "project_wages": 1007.0,
+      "state_sha256": "9d954c59010ee70b681ec63c4b3567fb8e5eb3dd47f3657094c62bd29aeaabb2",
+      "tide": "flood",
+      "weather": "light_rain",
+      "work_hours": 30.0
+    },
+    {
+      "cash": 6126989.68,
+      "crane_hours": 10,
+      "day": 336,
+      "project_wages": 1007.0,
+      "state_sha256": "99ed3d24f6517cca4bd5e3763c0ec029b4a794df7e281ffff1e726056780dd17",
+      "tide": "flood",
+      "weather": "clear",
+      "work_hours": 26.79
+    },
+    {
+      "cash": 6120220.79,
+      "crane_hours": 10,
+      "day": 337,
+      "project_wages": 1007.0,
+      "state_sha256": "f727d0ed99a85f8781622ae01d670a6cb63bbeb6f440636f4e5248b820db2d96",
+      "tide": "flood",
+      "weather": "clear",
+      "work_hours": 0.0
+    },
+    {
+      "cash": 6166501.66,
+      "crane_hours": 10,
+      "day": 338,
+      "project_wages": 1007.0,
+      "state_sha256": "8900c386a24b368e4f8ebfe27f19371b09570e58c2bb656e1f5b25c992471040",
+      "tide": "flood",
+      "weather": "strong_winds",
+      "work_hours": 0.0
+    }
+  ],
+  "forecast_payroll": {
+    "booked": 3735.0,
+    "regular": 5560.0
+  },
+  "freight_fee": 1079.57,
+  "project": 285,
+  "receipt": {
+    "accepted": 630,
+    "day": 329,
+    "job_id": 285,
+    "key": "composite",
+    "quality": 96,
+    "rejected": 0,
+    "stage": 0,
+    "supplier": "reliable"
+  },
+  "regular_shift": "intensive",
+  "scheduled_arrival": 330,
+  "seed": 73,
+  "start_day": 328
+}

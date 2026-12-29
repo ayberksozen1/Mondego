@@ -1,0 +1,14 @@
+{
+  "name": "Seasonal scheduling study, order arrivals spread fivefold",
+  "ruleset": "simulation",
+  "opening_cash_eur": 2500000,
+  "source": "Synthetic order portfolio of 22 vessels, arrivals after the opening five spread over five times the period; daily weather drawn from the CERRA reanalysis days of each season at Figueira da Foz, 1991-2020",
+  "horizon_days": 1716,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "order_arrival_stretch": 5,
+  "workshops": {
+    "fabrication": 2
+  }
+}

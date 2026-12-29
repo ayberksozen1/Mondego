@@ -1,0 +1,16 @@
+{
+  "name": "Seasonal scheduling study with the marine rules, a wave hindcast and a strict sea-trial wave limit",
+  "ruleset": "simulation",
+  "opening_cash_eur": 2500000,
+  "source": "As seasonal_metocean.json, with each day's offshore significant wave height and mean wave period taken from the daily maxima of the ERA5-Ocean wave reanalysis (Open-Meteo Marine Weather API, grid point 40.0 N, 9.0 W) on the date of its CERRA weather day, 1991-2020; sea trials wait from each vessel's limit in ITTC speed/power trial practice, an offshore significant wave height of 2.25*sqrt(L/100) m for measured waves (0.55 m for 6 m to 0.9 m for 16 m)",
+  "horizon_days": 1716,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "metocean_rules": true,
+  "wave_record": "experiments/data/figueira_waves.csv",
+  "trial_wave_limit_m": "ittc",
+  "workshops": {
+    "fabrication": 2
+  }
+}

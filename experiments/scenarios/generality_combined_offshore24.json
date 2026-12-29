@@ -1,0 +1,37 @@
+{
+  "name": "24 workers, 60 % before launch, larger hulls, arrivals spread twofold; offshore waves, sea-trial limit 2.4 m (entry 56)",
+  "ruleset": "simulation",
+  "opening_cash_eur": 1000000000,
+  "source": "As seasonal_metocean_waves_hourly_limit075.json under EDD, with the changes named (PROTOCOL.md, entry 56)",
+  "horizon_days": 6000,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "metocean_rules": true,
+  "wave_record": "experiments/data/figueira_waves.csv",
+  "workshops": {
+    "fabrication": 2
+  },
+  "wave_record_hourly": "experiments/data/figueira_waves_hourly.csv.gz",
+  "trial_window_hours": 4,
+  "trial_wave_limit_m": 2.4,
+  "workers": 24,
+  "stage_productivity": [
+    1,
+    0.5,
+    0.5,
+    0.5
+  ],
+  "portfolio_vessels": [
+    "fishing",
+    "rescue_launch",
+    "patrol",
+    "steel_workboat",
+    "yacht",
+    "coastal_ferry"
+  ],
+  "order_arrival_stretch": 2,
+  "rules": [
+    "edd"
+  ]
+}

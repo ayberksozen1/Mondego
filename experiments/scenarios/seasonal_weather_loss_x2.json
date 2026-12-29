@@ -1,0 +1,14 @@
+{
+  "name": "Seasonal scheduling study with doubled weather losses",
+  "ruleset": "simulation",
+  "opening_cash_eur": 2500000,
+  "source": "Synthetic order portfolio of 22 vessels; daily weather drawn from the CERRA reanalysis days of each season at Figueira da Foz, 1991-2020; every weather state's loss of production (1 minus its factor) doubled, as a stress test of the assumed factors",
+  "horizon_days": 1716,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "weather_loss_scale": 2,
+  "workshops": {
+    "fabrication": 2
+  }
+}

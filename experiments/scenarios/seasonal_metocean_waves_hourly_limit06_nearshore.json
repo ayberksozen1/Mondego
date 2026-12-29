@@ -1,0 +1,18 @@
+{
+  "name": "Marine rules, nearshore hourly trial windows, sea-trial limit 0.6 m (decision 41)",
+  "ruleset": "simulation",
+  "opening_cash_eur": 1000000000,
+  "source": "As seasonal_metocean_waves_hourly_limit06_long.json, with the nearshore-equivalent hourly wave record (PROTOCOL.md, decision 41)",
+  "horizon_days": 6000,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "metocean_rules": true,
+  "wave_record": "experiments/data/figueira_waves.csv",
+  "workshops": {
+    "fabrication": 2
+  },
+  "wave_record_hourly": "experiments/data/figueira_waves_hourly_nearshore.csv.gz",
+  "trial_window_hours": 4,
+  "trial_wave_limit_m": 0.6
+}

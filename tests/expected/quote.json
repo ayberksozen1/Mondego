@@ -1,0 +1,95 @@
+{
+  "at_penalty_cap": {
+    "cash_at_issue_delta": 0.0,
+    "delivered": true,
+    "due_day": 390,
+    "paid_day": 0,
+    "quote": {
+      "payment": 3624375.0,
+      "penalty": 2899500.0,
+      "premium": 0,
+      "rush_bonus": 0.0
+    }
+  },
+  "missing_acceptance": {
+    "delivered": false,
+    "quote": {
+      "payment": 6523875.0,
+      "penalty": 0.0,
+      "premium": 0,
+      "rush_bonus": 0.0
+    }
+  },
+  "on_deadline": {
+    "cash_at_issue_delta": 0.0,
+    "delivered": true,
+    "due_day": 390,
+    "paid_day": 0,
+    "quote": {
+      "payment": 7248750.0,
+      "penalty": 0.0,
+      "premium": 724875.0,
+      "rush_bonus": 0.0
+    }
+  },
+  "on_extended_deadline": {
+    "cash_at_issue_delta": 0.0,
+    "delivered": true,
+    "due_day": 390,
+    "paid_day": 0,
+    "quote": {
+      "payment": 6523875.0,
+      "penalty": 0.0,
+      "premium": 0,
+      "rush_bonus": 0.0
+    }
+  },
+  "one_day_late": {
+    "cash_at_issue_delta": 0.0,
+    "delivered": true,
+    "due_day": 390,
+    "paid_day": 0,
+    "quote": {
+      "payment": 6378900.23,
+      "penalty": 144975.01,
+      "premium": 0,
+      "rush_bonus": 0.0
+    }
+  },
+  "past_penalty_cap": {
+    "cash_at_issue_delta": 0.0,
+    "delivered": true,
+    "due_day": 390,
+    "paid_day": 0,
+    "quote": {
+      "payment": 3624375.0,
+      "penalty": 2899500.0,
+      "premium": 0,
+      "rush_bonus": 0.0
+    }
+  },
+  "rush_after_scope_change": {
+    "cash_at_issue_delta": 0.0,
+    "delivered": true,
+    "due_day": 390,
+    "paid_day": 0,
+    "quote": {
+      "payment": 7272750.0,
+      "penalty": 0.0,
+      "premium": 724875.0,
+      "rush_bonus": 0.0
+    }
+  },
+  "rush_on_original_deadline": {
+    "cash_at_issue_delta": 0.0,
+    "delivered": true,
+    "due_day": 390,
+    "paid_day": 0,
+    "quote": {
+      "payment": 8263575.0,
+      "penalty": 0.0,
+      "premium": 724875.0,
+      "rush_bonus": 1014825.0
+    }
+  }
+}

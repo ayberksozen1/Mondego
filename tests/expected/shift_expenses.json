@@ -1,0 +1,73 @@
+{
+  "bankruptcy": {
+    "cash": -51242.39,
+    "day": 24
+  },
+  "fire": {
+    "closing_cash": 475444.52,
+    "day": 3,
+    "energy_cost": 28.6,
+    "fire_response": 2500.0,
+    "opening_cash": 481550.87,
+    "operating_cost": 3606.35,
+    "payroll": 2565.0,
+    "project_wages": {
+      "fishing_skiff": 485.0,
+      "service": 935.0
+    },
+    "protection_staff": 110.0,
+    "shift": "intensive",
+    "training_days": 0,
+    "utility_opex": 12.0,
+    "water_cost": 5.75,
+    "work_hours": {
+      "fishing_skiff": 0.0,
+      "service": 0.0
+    }
+  },
+  "overdraft": {
+    "closing_cash": -2534.13,
+    "day": 4,
+    "energy_cost": 28.6,
+    "fire_response": 0.0,
+    "opening_cash": 1072.22,
+    "operating_cost": 3606.35,
+    "payroll": 2565.0,
+    "project_wages": {
+      "fishing_skiff": 485.0,
+      "service": 935.0
+    },
+    "protection_staff": 110.0,
+    "shift": "intensive",
+    "training_days": 0,
+    "utility_opex": 12.0,
+    "water_cost": 5.75,
+    "work_hours": {
+      "fishing_skiff": 0.0,
+      "service": 0.0
+    }
+  },
+  "regular": {
+    "closing_cash": 481550.87,
+    "day": 2,
+    "energy_cost": 49.72,
+    "fire_response": 0.0,
+    "opening_cash": 484500.0,
+    "operating_cost": 2949.13,
+    "payroll": 1885.0,
+    "project_wages": {
+      "fishing_skiff": 400.0,
+      "service": 680.0
+    },
+    "protection_staff": 110.0,
+    "shift": "normal",
+    "training_days": 1,
+    "utility_opex": 12.0,
+    "water_cost": 7.41,
+    "work_hours": {
+      "fishing_skiff": 0.0,
+      "service": 24.0
+    }
+  },
+  "seed": 42
+}

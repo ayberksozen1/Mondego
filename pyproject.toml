@@ -1,0 +1,114 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mondego"
+dynamic = ["version"]
+description = "A reproducible discrete-day simulation of a multi-project shipyard with weather- and tide-constrained marine operations and an interactive 3D client."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Ayberk Sözen", email = "ayberk.sozen@dec.uc.pt" }]
+requires-python = ">=3.11"
+keywords = [
+    "shipbuilding", "shipyard", "marine operations", "simulation", "scheduling",
+    "production planning", "naval architecture", "serious game",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "Natural Language :: English",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Education",
+    "Topic :: Games/Entertainment :: Simulation",
+    "Topic :: Scientific/Engineering",
+]
+# The simulation, the tests of its rules and the analysis commands use only the standard
+# library. Panda3D supplies the 3D client: renderer, interface and audio.
+dependencies = ["panda3d>=1.10.16,<1.11"]
+
+[project.optional-dependencies]
+dev = ["ruff==0.17.6"]
+
+[project.scripts]
+mondego = "yard_sim.cli:main"
+
+[tool.setuptools]
+# The art, sound and text files stay in src/assets, beside the package, in the source tree.
+# An installed copy carries them inside the package as yard_sim/assets, where resources.py
+# also looks. tests/check_packaging_logic.py keeps this list in step with the source tree.
+package-dir = {"" = "src", "yard_sim.assets" = "src/assets"}
+packages = [
+    "yard_sim",
+    "yard_sim.analysis",
+    "yard_sim.assets",
+    "yard_sim.catalogs",
+    "yard_sim.desktop",
+    "yard_sim.presentation",
+    "yard_sim.scene",
+    "yard_sim.simulation",
+    "yard_sim.simulation.yard",
+    "yard_sim.storage",
+    "yard_sim.ui",
+    "yard_sim.ui.panels",
+]
+
+[tool.setuptools.package-data]
+"yard_sim.assets" = ["**/*"]
+
+[tool.setuptools.dynamic]
+version = {attr = "yard_sim.__version__"}
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+src = ["src", "tests", "experiments"]
+extend-exclude = ["dist"]
+
+[tool.ruff.format]
+# Single quotes are the house style; docstrings keep double quotes.
+quote-style = "single"
+
+[tool.ruff.lint]
+# Pyflakes, pycodestyle, bugbear, import order, pyupgrade, comprehensions, simplifications,
+# returns, performance, refurb, ruff's own rules, pylint errors and warnings, blind excepts
+# and unused arguments; every public class, method and function of the model layer has a docstring.
+select = ["E", "F", "W", "B", "I", "UP", "C4", "SIM", "RET", "PIE", "PERF", "FURB", "RUF", "PLE", "PLW", "BLE", "ARG", "D101", "D102", "D103"]
+ignore = [
+    "E501",    # Geometry and catalogue tables keep one record per line.
+    "B905",    # zip() pairs sequences of known equal length throughout.
+    "C408",    # dict(key=value) reads better than a literal for keyword-style records.
+    "RUF001",  # Interface text uses typographic characters (en dash, middle dot, multiplication sign).
+    "RUF002",
+    "RUF003",
+    "RUF005",  # [*a, b] and a + [b] are used interchangeably for small sequences.
+    "RUF007",  # zip(a, a[1:]) is kept for the consecutive pairs of a polyline.
+    "RUF012",  # Class-level tables are read-only by convention; the code carries no type annotations.
+    "SIM102",  # A nested condition is kept where it separates a guard from the test it guards.
+    "SIM108",  # Nested conditional expressions read worse than the if-else blocks they would replace.
+    "PERF401", # An explicit loop is kept where the body reads as steps.
+    "PLW2901", # A loop variable is narrowed in place, such as a clipped polygon or a decoded file.
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["yard_sim"]
+
+[tool.ruff.lint.per-file-ignores]
+# Docstrings are required in the model layer; the client, tests, experiments and tools are exempt.
+"src/yard_sim/{application,audio}.py" = ["D101", "D102", "D103"]
+"src/yard_sim/{desktop,scene,ui}/**" = ["D101", "D102", "D103"]
+"{tests,experiments,tools}/**" = ["D101", "D102", "D103"]
+"build.py" = ["D101", "D102", "D103"]
+# The independent recomputation is kept as it was written, with its percent formatting.
+"experiments/independent_recompute.py" = ["D101", "D102", "D103", "UP031"]
+# Mesh builders define small helpers inside loops and call them in the same iteration.
+"src/yard_sim/scene/**" = ["B023"]
+# Test and experiment harnesses catch every exception to report it, and share hook signatures.
+"tests/**" = ["B023", "BLE001", "ARG001", "ARG002", "ARG005", "PLW1510", "SIM115"]
+"experiments/**" = ["BLE001", "ARG002", "SIM115"]

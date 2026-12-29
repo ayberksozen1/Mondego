@@ -1,0 +1,23 @@
+{
+  "name": "crew limit of 0.68 workers per metre; offshore waves, sea-trial limit 0.75 m, whole reanalysis years (entry 62)",
+  "ruleset": "simulation",
+  "opening_cash_eur": 1000000000,
+  "source": "As seasonal_metocean_waves_hourly_limit075.json under EDD, with the changes named (PROTOCOL.md, entry 62)",
+  "horizon_days": 6000,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "metocean_rules": true,
+  "wave_record": "experiments/data/figueira_waves.csv",
+  "workshops": {
+    "fabrication": 2
+  },
+  "wave_record_hourly": "experiments/data/figueira_waves_hourly.csv.gz",
+  "trial_window_hours": 4,
+  "trial_wave_limit_m": 0.75,
+  "hull_crew_per_metre": 0.68,
+  "weather_sequence": "historical_years",
+  "rules": [
+    "edd"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "winter": {"moderate_snow": 0.0, "very_heavy_snow": 0.0},
+  "spring": {"moderate_snow": 0.0, "very_heavy_snow": 0.0},
+  "summer": {"moderate_snow": 0.0, "very_heavy_snow": 0.0},
+  "autumn": {"moderate_snow": 0.0, "very_heavy_snow": 0.0}
+}

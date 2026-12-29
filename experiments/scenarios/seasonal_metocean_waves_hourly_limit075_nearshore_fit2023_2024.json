@@ -1,0 +1,21 @@
+{
+  "name": "Marine rules, nearshore hourly trial windows, sea-trial limit 0.75 m, mapping fitted to 2023 and 2024 (decision 43)",
+  "ruleset": "simulation",
+  "opening_cash_eur": 1000000000,
+  "source": "As seasonal_metocean_waves_hourly_limit075_nearshore.json, with the nearshore record fitted to 2023 and 2024 and EDD alone",
+  "horizon_days": 6000,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "metocean_rules": true,
+  "wave_record": "experiments/data/figueira_waves.csv",
+  "workshops": {
+    "fabrication": 2
+  },
+  "wave_record_hourly": "experiments/data/figueira_waves_hourly_nearshore_fit2023_2024.csv.gz",
+  "trial_window_hours": 4,
+  "trial_wave_limit_m": 0.75,
+  "rules": [
+    "edd"
+  ]
+}

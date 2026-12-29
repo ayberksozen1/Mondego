@@ -1,0 +1,4 @@
+# Runtime dependency of the 3D client, pinned to the version used for the tests and reported results.
+# The simulation, its tests and the analysis commands need only the Python standard library (3.11+);
+# experiments/README.md names the five scripts that need SALib, NumPy, SciPy or Panda3D.
+panda3d==1.10.16

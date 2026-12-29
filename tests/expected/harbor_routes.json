@@ -1,0 +1,7 @@
+{
+  "harbor_rib": {"start": [-93, -10], "length": 146.066, "halfway": [-91.058, -4.885, 158.785]},
+  "pilot": {"start": [73, -12], "length": 177.534, "halfway": [72.986, -4.349, 176.838]},
+  "fishing": {"start": [-62, -202], "length": 306.564, "halfway": [0.985, -207.536, 88.873]},
+  "campus_research_17": {"start": [-151, -116], "length": 303.403, "halfway": [-0.079, -129.877, 91.3]},
+  "coastal_freighter": {"start": [-151, -200], "length": 308.132, "halfway": [0.013, -227.074, 89.524]}
+}

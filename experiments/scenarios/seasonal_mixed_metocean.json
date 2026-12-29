@@ -1,0 +1,17 @@
+{
+  "name": "Seasonal scheduling study with a mixed portfolio and the marine rules",
+  "ruleset": "simulation",
+  "source": "Synthetic portfolio of 22 orders: 12 small new builds of 7 to 12 m, 4 large new builds of 20 and 32 m on a deepened slipway and berths, and 6 refits of 10.5 to 29 m at the outfitting berths; arrivals spread 1.4 times to keep the work per day near the study's; opening cash raised to 6 million euros for the large orders' materials; CERRA weather days of each season at Figueira da Foz, 1991-2020; tide windows, sea trials and storms switched on",
+  "horizon_days": 3000,
+  "opening_cash_eur": 6000000,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "metocean_rules": true,
+  "portfolio_vessels": ["service", "fishing", "electric", "patrol", "wood_launch", "day_cruiser", "coastal_ferry", "car_ferry"],
+  "portfolio_refits": ["yacht", "steel_workboat", "rescue_launch", "harbor_tug", "coastal_freighter", "coastal_ferry"],
+  "order_arrival_stretch": 1.4,
+  "workshops": {
+    "fabrication": 2
+  }
+}

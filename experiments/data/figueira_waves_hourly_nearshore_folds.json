@@ -1,0 +1,74 @@
+{
+  "decision": 43,
+  "folds": [
+    {
+      "fitted_on": [
+        2024,
+        2025
+      ],
+      "left_out": 2023,
+      "record": "experiments/data/figueira_waves_hourly_nearshore_fit2024_2025.csv.gz",
+      "record_sha256": "1fb99fd34455ed1b67e3894316070835654ceaba35c0ee9773636a12cd7e4db7",
+      "days_with_a_4h_window_pct": {
+        "0.6": 11.1,
+        "0.75": 23.7,
+        "0.9": 35.5,
+        "1.0": 44.7,
+        "1.2": 57.1,
+        "2.4": 89.9
+      },
+      "scenarios": [
+        "seasonal_metocean_waves_hourly_limit06_nearshore_fit2024_2025",
+        "seasonal_metocean_waves_hourly_limit06_slipways3_nearshore_fit2024_2025",
+        "seasonal_metocean_waves_hourly_limit075_nearshore_fit2024_2025",
+        "seasonal_metocean_waves_hourly_limit075_slipways3_nearshore_fit2024_2025"
+      ]
+    },
+    {
+      "fitted_on": [
+        2023,
+        2025
+      ],
+      "left_out": 2024,
+      "record": "experiments/data/figueira_waves_hourly_nearshore_fit2023_2025.csv.gz",
+      "record_sha256": "c26a420f666e0a7fccb77bf793b23d63012d59030fdf352965f7b7240caaa95e",
+      "days_with_a_4h_window_pct": {
+        "0.6": 11.4,
+        "0.75": 23.6,
+        "0.9": 35.2,
+        "1.0": 44.2,
+        "1.2": 57.0,
+        "2.4": 89.6
+      },
+      "scenarios": [
+        "seasonal_metocean_waves_hourly_limit06_nearshore_fit2023_2025",
+        "seasonal_metocean_waves_hourly_limit06_slipways3_nearshore_fit2023_2025",
+        "seasonal_metocean_waves_hourly_limit075_nearshore_fit2023_2025",
+        "seasonal_metocean_waves_hourly_limit075_slipways3_nearshore_fit2023_2025"
+      ]
+    },
+    {
+      "fitted_on": [
+        2023,
+        2024
+      ],
+      "left_out": 2025,
+      "record": "experiments/data/figueira_waves_hourly_nearshore_fit2023_2024.csv.gz",
+      "record_sha256": "9ee513d1e8c21a7ad207a52d827536f7b36b2fc8ccf7846c637f103db64f25d5",
+      "days_with_a_4h_window_pct": {
+        "0.6": 13.1,
+        "0.75": 25.9,
+        "0.9": 37.8,
+        "1.0": 44.7,
+        "1.2": 56.5,
+        "2.4": 88.2
+      },
+      "scenarios": [
+        "seasonal_metocean_waves_hourly_limit06_nearshore_fit2023_2024",
+        "seasonal_metocean_waves_hourly_limit06_slipways3_nearshore_fit2023_2024",
+        "seasonal_metocean_waves_hourly_limit075_nearshore_fit2023_2024",
+        "seasonal_metocean_waves_hourly_limit075_slipways3_nearshore_fit2023_2024"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "seed": 42,
+  "initial": {
+    "crane": 85.0,
+    "workshop": 85.0,
+    "site": 85.0
+  },
+  "after_work": {
+    "crane": 85.0,
+    "workshop": 84.15,
+    "site": 84.54
+  },
+  "cash_before_service": 5208.78,
+  "booked_shift": {
+    "day": 3,
+    "forecast": [
+      {
+        "group": "workshop",
+        "cost": 2400,
+        "status": "expected"
+      },
+      {
+        "group": "site",
+        "cost": 1600,
+        "status": "funds"
+      }
+    ],
+    "conditions": {
+      "crane": 100.0,
+      "workshop": 99.36,
+      "site": 84.08
+    },
+    "events": [
+      "planned",
+      "workshop"
+    ],
+    "charge": 4200.0,
+    "cash": -1810.45,
+    "generated_waste": 79.1,
+    "crane_available": 6,
+    "workshop_slot": [
+      10,
+      16
+    ]
+  },
+  "deferred": {
+    "day": 4,
+    "reason": "funds"
+  },
+  "following_shift": {
+    "day": 4,
+    "forecast": [
+      {
+        "group": "site",
+        "cost": 1600,
+        "status": "expected"
+      }
+    ],
+    "conditions": {
+      "crane": 100.0,
+      "workshop": 98.51,
+      "site": 99.54
+    },
+    "events": [
+      "site"
+    ],
+    "charge": 1600.0,
+    "cash": 93715.26,
+    "generated_waste": 115.91,
+    "crane_available": 8,
+    "workshop_slot": [
+      8.0,
+      16
+    ]
+  }
+}

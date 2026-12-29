@@ -1,0 +1,15 @@
+{
+  "name": "Seasonal scheduling study, the crew limit only (decision 22)",
+  "ruleset": "simulation",
+  "opening_cash_eur": 2500000,
+  "source": "As seasonal_scheduling.json, with the work-content factors switched off and the crew limit kept (PROTOCOL.md, decision 22)",
+  "horizon_days": 1716,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "workshops": {
+    "fabrication": 2
+  },
+  "crew_limit": true,
+  "work_factors": false
+}

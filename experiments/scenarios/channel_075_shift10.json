@@ -1,0 +1,24 @@
+{
+  "name": "Channel 0.75 m shallower than the berths, 10-hour shift, 2 positions, sea trials need water at their return (entry 57)",
+  "ruleset": "simulation",
+  "opening_cash_eur": 1000000000,
+  "source": "As seasonal_metocean_waves_hourly_limit075.json at 2.4 m under EDD, with the changes named (PROTOCOL.md, entry 57)",
+  "horizon_days": 6000,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "metocean_rules": true,
+  "wave_record": "experiments/data/figueira_waves.csv",
+  "workshops": {
+    "fabrication": 2
+  },
+  "wave_record_hourly": "experiments/data/figueira_waves_hourly.csv.gz",
+  "trial_window_hours": 4,
+  "trial_wave_limit_m": 2.4,
+  "rules": [
+    "edd"
+  ],
+  "shift": "intensive",
+  "channel_shoaling_m": 0.75,
+  "trial_return_tide": true
+}

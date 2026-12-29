@@ -1,0 +1,18 @@
+{
+  "name": "Seasonal scheduling study with the marine rules and a wave hindcast and hourly trial windows, summer time on the calendar's dates (entry 64)",
+  "ruleset": "simulation",
+  "opening_cash_eur": 2500000,
+  "source": "As seasonal_metocean_waves_hourly.json, except that the yard's clock keeps summer time on the dates of the run's calendar (PROTOCOL.md, entry 64)",
+  "horizon_days": 1716,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "metocean_rules": true,
+  "wave_record": "experiments/data/figueira_waves.csv",
+  "workshops": {
+    "fabrication": 2
+  },
+  "wave_record_hourly": "experiments/data/figueira_waves_hourly.csv.gz",
+  "trial_window_hours": 4,
+  "summer_time": "calendar"
+}

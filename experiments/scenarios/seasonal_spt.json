@@ -1,0 +1,19 @@
+{
+  "name": "Seasonal scheduling study with shortest processing time as a fourth rule (decision 23)",
+  "ruleset": "simulation",
+  "opening_cash_eur": 2500000,
+  "source": "As seasonal_scheduling.json, with shortest processing time run as a fourth rule in the same replications (PROTOCOL.md, decision 23)",
+  "horizon_days": 1716,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "workshops": {
+    "fabrication": 2
+  },
+  "rules": [
+    "fifo",
+    "edd",
+    "slack",
+    "spt"
+  ]
+}

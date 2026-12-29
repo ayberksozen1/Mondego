@@ -1,0 +1,30 @@
+{
+  "name": "Seasonal scheduling study with deep hulls, 6-hour shifts and the marine rules, summer time on the calendar's dates (entry 64)",
+  "ruleset": "simulation",
+  "opening_cash_eur": 2500000,
+  "source": "As seasonal_deep_short_metocean.json, except that the yard's clock keeps summer time on the dates of the run's calendar (PROTOCOL.md, entry 64)",
+  "horizon_days": 2538,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "shift": "economy",
+  "portfolio_vessels": [
+    "service",
+    "fishing",
+    "electric",
+    "patrol",
+    "sailing_yacht_12",
+    "dock_tug_17",
+    "wood_launch",
+    "harbor_rib",
+    "day_cruiser",
+    "rescue_launch",
+    "electric_taxi"
+  ],
+  "metocean_rules": true,
+  "workshops": {
+    "fabrication": 2
+  },
+  "drying_berths": true,
+  "summer_time": "calendar"
+}

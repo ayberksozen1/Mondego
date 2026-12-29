@@ -1,0 +1,14 @@
+{
+  "name": "Seasonal scheduling study with whole historical weather years",
+  "ruleset": "simulation",
+  "opening_cash_eur": 2500000,
+  "source": "Synthetic order portfolio of 22 vessels; each model year replays one complete year of the CERRA reanalysis at Figueira da Foz, 1991-2020, so consecutive days keep their observed persistence",
+  "horizon_days": 1716,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "weather_sequence": "historical_years",
+  "workshops": {
+    "fabrication": 2
+  }
+}

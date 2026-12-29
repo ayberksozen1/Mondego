@@ -1,0 +1,70 @@
+{
+  "format": 27,
+  "opening_condition": 92.0,
+  "opening_offers": [
+    "service",
+    "wood_launch",
+    "steel_workboat",
+    "fishing",
+    "electric",
+    "patrol",
+    "harbor_rib",
+    "day_cruiser",
+    "rescue_launch",
+    "electric_taxi"
+  ],
+  "opening_safety": 92.0,
+  "shifts": [
+    {
+      "cash": 450000.0,
+      "condition": 92.0,
+      "day": 1,
+      "safety": 92.0
+    },
+    {
+      "cash": 447702.85,
+      "condition": 92.0,
+      "day": 2,
+      "safety": 93.5
+    },
+    {
+      "cash": 445405.7,
+      "condition": 92.0,
+      "day": 3,
+      "safety": 93.9
+    },
+    {
+      "cash": 443108.55,
+      "condition": 92.0,
+      "day": 4,
+      "safety": 93.6
+    },
+    {
+      "cash": 440811.4,
+      "condition": 92.0,
+      "day": 5,
+      "safety": 93.3
+    },
+    {
+      "cash": 438514.25,
+      "condition": 92.0,
+      "day": 6,
+      "safety": 93.1
+    },
+    {
+      "cash": 436217.1,
+      "condition": 92.0,
+      "day": 7,
+      "safety": 92.8
+    }
+  ],
+  "weekly_safety": [
+    92.0,
+    93.5,
+    93.9,
+    93.6,
+    93.3,
+    93.1,
+    92.8
+  ]
+}

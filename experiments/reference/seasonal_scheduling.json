@@ -1,0 +1,47 @@
+{
+  "scenario": "seasonal_scheduling.json",
+  "runs": 30,
+  "seed": 1,
+  "files": [
+    "runs.csv",
+    "orders.csv",
+    "pairs.csv",
+    "summary.csv",
+    "portfolio.csv",
+    "calendar.csv"
+  ],
+  "seasons": {
+    "spring": {
+      "runs.csv": "f22e1ebfccec7430d96d695c921a626c4c1e35fa9e57fa9a6a586634ec53f1f5",
+      "orders.csv": "b3843dfe6611eeb136fabdea5b94debc1f88e7ccf9799569ceb6ac8ad90eac6e",
+      "pairs.csv": "2ab72132f18e6f75460b39420ed0f006845ea115321dfdbcd1801e56cbeaed3d",
+      "summary.csv": "16011aed21eb61865ac67a7d031db725eb3afc66ef22e6408ae38ce4ef6d3fe3",
+      "portfolio.csv": "1bf1ce8b673b31b4998f12f49c6d353cfe8f4ddc2d7f1c6b2ee146db1ca6e2e7",
+      "calendar.csv": "35b1706cffd66c97483edb0c78065ac534d201c726240a5f1cfec3c06f7cc0b7"
+    },
+    "summer": {
+      "runs.csv": "da61cb3c87488e4bc4c6550290d33761fca0c87b42c2e6e1228c664bafcc21c0",
+      "orders.csv": "9317a1e2a00a37844768fa1161edeb50b0df55aec50ecf8b1740334e6d4a114a",
+      "pairs.csv": "9316ad787971271a38b33ef0e8b821f7716e6964a31ed9bb7dc22b0b51ded066",
+      "summary.csv": "6dc2add848410204e0b8edd1ab408aa6c66aea607b36aaa5448d03b6bcf8a133",
+      "portfolio.csv": "1bf1ce8b673b31b4998f12f49c6d353cfe8f4ddc2d7f1c6b2ee146db1ca6e2e7",
+      "calendar.csv": "10b8a2dfe2a3a500c44bd47c5231e3cbbac5aea8891073a1682b98def57835ff"
+    },
+    "autumn": {
+      "runs.csv": "8e3ebb656ef435f350b25798a36e06475b2a608aeb419cc67465fa01545cfe02",
+      "orders.csv": "08bd07c7015074255470f0683fcef223910f80b34723fd816b8c61a0b404d533",
+      "pairs.csv": "c2a5418696c3b2345874123aaae1bf1cdb78adb123bede62142e9dd1c63cc9d2",
+      "summary.csv": "8cdb01fab4b1bd90549f4c1b573c33bdb8b432fc853fa4ac7d61299d5b4f8c2e",
+      "portfolio.csv": "1bf1ce8b673b31b4998f12f49c6d353cfe8f4ddc2d7f1c6b2ee146db1ca6e2e7",
+      "calendar.csv": "039cf0b7fbdaf3f4897ece2cd19e7e29ef6c55a7890261935fb70de7621c8d32"
+    },
+    "winter": {
+      "runs.csv": "b783456a2defa135807990712950543d8ef3c3a7fdaea9f5a0ceefb8f527fa27",
+      "orders.csv": "8822721277b1a6ec1be7342ec39bd8354f3dba3eec548c16fc544b3454db3abd",
+      "pairs.csv": "e30e6b8076223836439cc17b129bdf244e02a6715386bb5427e33b4cef48f010",
+      "summary.csv": "6e996f19ca8588215ef9edb44d679852c56da71f12a026fc11ef3fc4e359c07c",
+      "portfolio.csv": "1bf1ce8b673b31b4998f12f49c6d353cfe8f4ddc2d7f1c6b2ee146db1ca6e2e7",
+      "calendar.csv": "b09b55fab3861cdc944e27b702188089fb2612bfe0b91dbc441aa015ca931a4f"
+    }
+  }
+}

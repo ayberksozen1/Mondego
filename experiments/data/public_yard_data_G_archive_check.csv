@@ -1,0 +1,10 @@
+record,field,value,source,status,context,via
+G4,"six phases (12, 12, 7, 12, 12, 7 weeks)",Duration:\s*12 weeks.*?Duration:\s*12 weeks.*?Duration:\s*7 weeks.*?Duration:\s*12 weeks.*?Duration:\s*12 weeks.*?Duration:\s*7 weeks,R2,source not readable,,
+G4,overall 17 months,17[- ]month,R2,source not readable,,
+G4,length 13.6 m,Length:\s*13\.6\s?m,R1,source not readable,,
+G4,composite hull,"Hull, deck and wheelhouse are constructed of\s+composite",R1,source not readable,,
+series 13.6 m,two hull fit-out positions,Hull Fit-?out Slot 1.*Hull Fit-?out Slot 2|Hull Fit-?out Slot 2.*Hull Fit-?out Slot 1,R3,source not readable,,
+series 13.6 m,target of six a year,six of these all-\s*weather lifeboats every year,R3,source not readable,,
+series 19 m,"20 vessels, 10 per shipyard",20\s+in\s+total\s+\(10\s+per\s+shipyard\),C1,source not readable,,
+series 19 m,deliveries by year,delivered\s+in\s+2017,C1,source not readable,,
+series 19 m,length 19 m,19\s+metres\s+in\s+length,C2,source not readable,,

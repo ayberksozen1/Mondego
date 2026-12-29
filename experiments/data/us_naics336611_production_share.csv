@@ -1,0 +1,9 @@
+year,production_workers,all_employees,production_share,production_series,employees_series,note
+2016,65354,101445,0.6442309,https://fred.stlouisfed.org/series/AIES336611PWEUS,https://fred.stlouisfed.org/series/AIES336611EMPUS,"US industry total (NAICS 336611, ship building and repairing), U.S. Census Bureau, Annual Integrated Economic Survey (AIES, which took in the legacy surveys' historical results), via FRED; recorded by the author. The FRED pages (updated 10 September 2026, read on 18 December 2026) list 2019-2023 values equal to these; 2016-2018 were not shown there and are as recorded. A national ratio, not an observation of builder Y1."
+2017,62087,97083,0.6395249,https://fred.stlouisfed.org/series/AIES336611PWEUS,https://fred.stlouisfed.org/series/AIES336611EMPUS,as above
+2018,60940,95810,0.6360505,https://fred.stlouisfed.org/series/AIES336611PWEUS,https://fred.stlouisfed.org/series/AIES336611EMPUS,as above
+2019,59143,95449,0.6196293,https://fred.stlouisfed.org/series/AIES336611PWEUS,https://fred.stlouisfed.org/series/AIES336611EMPUS,as above
+2020,61706,98660,0.6254409,https://fred.stlouisfed.org/series/AIES336611PWEUS,https://fred.stlouisfed.org/series/AIES336611EMPUS,as above
+2021,61548,99769,0.6169051,https://fred.stlouisfed.org/series/AIES336611PWEUS,https://fred.stlouisfed.org/series/AIES336611EMPUS,as above
+2022,62223,98695,0.6304575,https://fred.stlouisfed.org/series/AIES336611PWEUS,https://fred.stlouisfed.org/series/AIES336611EMPUS,as above
+2023,59916,95954,0.6244242,https://fred.stlouisfed.org/series/AIES336611PWEUS,https://fred.stlouisfed.org/series/AIES336611EMPUS,as above

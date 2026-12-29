@@ -1,0 +1,34 @@
+{
+  "name": "Sea-trial limits that close as often as the bar did, 2 positions, whole reanalysis years (entry 59)",
+  "ruleset": "simulation",
+  "opening_cash_eur": 1000000000,
+  "source": "As seasonal_metocean_waves_hourly_limit075.json under EDD (PROTOCOL.md, entry 59)",
+  "horizon_days": 6000,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "metocean_rules": true,
+  "wave_record": "experiments/data/figueira_waves.csv",
+  "workshops": {
+    "fabrication": 2
+  },
+  "wave_record_hourly": "experiments/data/figueira_waves_hourly.csv.gz",
+  "trial_window_hours": 4,
+  "trial_wave_limit_m": {
+    "service": 2.3,
+    "fishing": 2.3,
+    "electric": 2.3,
+    "patrol": 2.9,
+    "yacht": 2.9,
+    "steel_workboat": 2.9,
+    "wood_launch": 2.3,
+    "harbor_rib": 2.3,
+    "day_cruiser": 2.3,
+    "rescue_launch": 2.3,
+    "electric_taxi": 2.3
+  },
+  "weather_sequence": "historical_years",
+  "rules": [
+    "edd"
+  ]
+}

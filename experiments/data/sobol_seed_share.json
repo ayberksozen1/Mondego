@@ -1,0 +1,32 @@
+{
+ "output": "mean_late_days",
+ "points": 16,
+ "seeds": 30,
+ "runs": 480,
+ "stored_runs_repeat": true,
+ "variance_of_design": 2825.31,
+ "variance_over_seeds_pooled": 412.27,
+ "variance_over_seeds_range": [
+  291.6,
+  642.05
+ ],
+ "seeds_share": 0.146,
+ "point_means": [
+  265.3,
+  215.6,
+  284.5,
+  204.7,
+  297.9,
+  244.0,
+  312.8,
+  208.4,
+  282.3,
+  283.9,
+  271.4,
+  168.8,
+  221.1,
+  204.2,
+  362.6,
+  210.5
+ ]
+}

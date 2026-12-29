@@ -1,0 +1,56 @@
+{
+  "annual_reports": {
+    "R4": {
+      "register_document": "A14103345",
+      "saved_sha256": "6e519dddaf65816a3f9713312c606d2b895d912152949dd8fbf8018028aa3658",
+      "identical_to_register": true
+    },
+    "R5": {
+      "register_document": "A16270594",
+      "saved_sha256": "6fd54ab0bc395f031bd4b365a88b2a408e1c78bfa68afc01f74aa58547c19807",
+      "identical_to_register": true
+    },
+    "R6": {
+      "register_document": "A17767049",
+      "saved_sha256": "cc1c77174a56b23a243989e79bb7db4627edaf45bef01fcf5b8346c01db9473d",
+      "identical_to_register": true
+    },
+    "R7": {
+      "register_document": "A19286126",
+      "saved_sha256": "82b3c4edd3216406a8e6d26999a77942b95748ec7509848feb0e8010e1e4fd40",
+      "identical_to_register": true
+    }
+  },
+  "archive_snapshots": {
+    "R1": {
+      "print_gives": "20260726234805",
+      "closest": "20260726234805",
+      "status": "200"
+    },
+    "R2": {
+      "print_gives": "20250906230511",
+      "closest": "20250906230511",
+      "status": "200"
+    },
+    "R3": {
+      "print_gives": "20250717121948",
+      "closest": "20250717121948",
+      "status": "200"
+    },
+    "C1": {
+      "print_gives": null,
+      "closest": "20260413071450",
+      "status": "200"
+    },
+    "C2": {
+      "print_gives": null,
+      "closest": "20261021231230",
+      "status": "200"
+    },
+    "C3": {
+      "print_gives": null,
+      "closest": "20251205161440",
+      "status": "200"
+    }
+  }
+}

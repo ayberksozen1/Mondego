@@ -1,0 +1,29 @@
+{
+  "name": "Seasonal scheduling study with deep hulls at berths that keep them afloat, 6-hour shifts and the marine rules",
+  "ruleset": "simulation",
+  "opening_cash_eur": 2500000,
+  "source": "Synthetic order portfolio of 22 vessels, four of them hulls that draw 1.78 and 1.80 m at berths built for 2.7 m, which keep them afloat with 0.25 m under the keel at the lowest tide; daily weather drawn from the CERRA reanalysis days of each season at Figueira da Foz, 1991-2020; tide windows, sea trials and storms switched on",
+  "horizon_days": 2538,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "shift": "economy",
+  "portfolio_vessels": [
+    "service",
+    "fishing",
+    "electric",
+    "patrol",
+    "sailing_yacht_12",
+    "dock_tug_17",
+    "wood_launch",
+    "harbor_rib",
+    "day_cruiser",
+    "rescue_launch",
+    "electric_taxi"
+  ],
+  "metocean_rules": true,
+  "workshops": {
+    "fabrication": 2
+  },
+  "dock_level": 1
+}

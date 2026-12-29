@@ -1,0 +1,15 @@
+{
+  "name": "Seasonal scheduling study with the marine rules and a wave hindcast",
+  "ruleset": "simulation",
+  "opening_cash_eur": 2500000,
+  "source": "As seasonal_metocean.json, with each day's offshore significant wave height and mean wave period taken from the daily maxima of the ERA5-Ocean wave reanalysis (Open-Meteo Marine Weather API, grid point 40.0 N, 9.0 W) on the date of its CERRA weather day, 1991-2020",
+  "horizon_days": 1716,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "metocean_rules": true,
+  "wave_record": "experiments/data/figueira_waves.csv",
+  "workshops": {
+    "fabrication": 2
+  }
+}

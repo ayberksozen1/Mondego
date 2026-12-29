@@ -1,0 +1,13 @@
+{
+  "name": "Seasonal scheduling study with two slipway positions and three fabrication stations",
+  "ruleset": "simulation",
+  "opening_cash_eur": 2500000,
+  "source": "Synthetic order portfolio of 22 vessels; daily weather drawn from the CERRA reanalysis days of each season at Figueira da Foz, 1991-2020; a third fabrication station without a third slipway position (PROTOCOL.md, decision 37)",
+  "horizon_days": 1716,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "workshops": {
+    "fabrication": 3
+  }
+}

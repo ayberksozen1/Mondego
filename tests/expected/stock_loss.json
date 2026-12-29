@@ -1,0 +1,60 @@
+{
+  "after": {
+    "kit": 461,
+    "kit_cost": 1814.58,
+    "offcuts_in_kit": 461,
+    "offcuts_lost": 19,
+    "offcuts_on_hand": 0,
+    "on_hand": 0,
+    "project_materials": 1814.58,
+    "reserved": 0,
+    "shortage": 1339,
+    "stock_value": 0.0
+  },
+  "before": {
+    "kit": 0,
+    "kit_cost": 0.0,
+    "offcuts_in_kit": 0,
+    "offcuts_lost": 0,
+    "offcuts_on_hand": 480,
+    "on_hand": 480,
+    "project_materials": 0.0,
+    "reserved": 480,
+    "shortage": 1320,
+    "stock_value": 1878.83
+  },
+  "cash": 569674.13,
+  "control": {
+    "kit": 483,
+    "kit_cost": 1901.18,
+    "offcuts_in_kit": 480,
+    "offcuts_lost": 0,
+    "offcuts_on_hand": 0,
+    "on_hand": 0,
+    "project_materials": 1901.18,
+    "reserved": 0,
+    "shortage": 1317,
+    "stock_value": 0.0
+  },
+  "difficulty": "normal",
+  "event": {
+    "amount": 86.6,
+    "day": 4,
+    "kind": "theft",
+    "quantity": 22,
+    "resource": "aluminium",
+    "text": "Theft from the warehouse \u00b7 22 kg of Aluminum. Inventory loss was \u20ac87."
+  },
+  "following_cash": 567126.29,
+  "following_day": 5,
+  "incoming": {
+    "arrival": 4,
+    "cost": 22.35,
+    "quantity": 3
+  },
+  "rescue_job": 9,
+  "seed": 16,
+  "service_job": 1,
+  "shift_expense": 2570.19,
+  "thefts": 1
+}

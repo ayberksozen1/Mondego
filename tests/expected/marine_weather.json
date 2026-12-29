@@ -1,0 +1,66 @@
+{
+  "canoe": {
+    "seed": 1980,
+    "storm": {
+      "day": 5,
+      "weather": "storm",
+      "offshore_hs": 3.28,
+      "harbor_hs": 2.29,
+      "wave_wear": 2.8,
+      "trial_reason": "storm"
+    },
+    "crane_hold": "The storm delayed crane operations.",
+    "damage": {
+      "site": 20.55,
+      "workshop": 13.7
+    },
+    "repair_charge": 4000.0,
+    "launch_day": 6,
+    "launch_weather": "light_rain",
+    "launch_hours": [
+      8,
+      9
+    ]
+  },
+  "flagship": {
+    "seed": 73,
+    "forced_float_out_hold": {
+      "day": 329,
+      "slot": null,
+      "reason": "A storm delayed the dry dock float-out."
+    },
+    "float_out_day": 330,
+    "trial_fee": 2000.0,
+    "forecast": {
+      "day": 332,
+      "weather": "light_rain",
+      "offshore_hs": 1.37,
+      "harbor_hs": 0.83,
+      "wave_wear": 0.18,
+      "trial_reason": ""
+    },
+    "actual": {
+      "day": 332,
+      "weather": "storm",
+      "offshore_hs": 2.84,
+      "harbor_hs": 1.93,
+      "wave_wear": 2.98,
+      "trial_reason": "storm"
+    },
+    "delay": {
+      "kind": "test_delay",
+      "job": 224,
+      "trial": true,
+      "reason": "storm",
+      "previous_day": 332,
+      "next_day": 333
+    },
+    "report": {
+      "day": 333,
+      "source": "sea_trial",
+      "attempt": 1,
+      "passed": false
+    },
+    "climate_seed": 240
+  }
+}

@@ -1,0 +1,26 @@
+"""White-ground product portraits for the shipyard stock catalog."""
+
+STOCK_PORTRAIT_REGIONS = {
+    'material-aluminium': (3, 3, 312, 172),
+    'material-composite': (331, 3, 310, 190),
+    'material-engine': (659, 3, 204, 190),
+    'material-battery': (987, 3, 286, 190),
+    'material-electronics': (1315, 3, 179, 190),
+    'material-fittings': (3, 207, 293, 190),
+    'material-steel': (331, 207, 291, 190),
+    'material-wood': (659, 207, 312, 170),
+    'material-coatings': (987, 207, 226, 190),
+    'material-engine_medium': (1315, 207, 229, 190),
+    'material-engine_heavy': (3, 411, 234, 190),
+    'material-engine_electric': (331, 411, 217, 190),
+    'material-engine_diesel_350': (659, 411, 264, 190),
+    'material-engine_electric_60': (987, 411, 229, 190),
+    'material-engine_outboard_40': (1315, 411, 135, 190),
+    'material-engine_outboard_115': (3, 615, 110, 190),
+    'material-engine_diesel_650': (331, 615, 231, 190),
+    'material-engine_diesel_1000': (659, 615, 259, 190),
+    'material-genset_diesel_35': (987, 615, 238, 190),
+    'material-genset_diesel_60': (1315, 615, 214, 190),
+    'material-genset_diesel_99': (3, 819, 236, 190),
+    'material-crane_spare': (331, 819, 305, 190),
+}

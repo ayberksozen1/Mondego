@@ -1,0 +1,30 @@
+{
+  "name": "Seasonal scheduling study with deep hulls, 6-hour shifts and the marine rules, with the measured tide of Cascais",
+  "ruleset": "simulation",
+  "opening_cash_eur": 2500000,
+  "source": "Synthetic order portfolio of 22 vessels, four of them hulls that draw 1.78 and 1.80 m in a berth built for 2.0 m, a drying berth on which they take the ground at low water; daily weather drawn from the CERRA reanalysis days of each season at Figueira da Foz, 1991-2020; tide windows, sea trials and storms switched on; the tide is the hourly sea level measured at Cascais (UHSLC station 209, 1991-2005; PROTOCOL.md, decision 32)",
+  "horizon_days": 2538,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "shift": "economy",
+  "portfolio_vessels": [
+    "service",
+    "fishing",
+    "electric",
+    "patrol",
+    "sailing_yacht_12",
+    "dock_tug_17",
+    "wood_launch",
+    "harbor_rib",
+    "day_cruiser",
+    "rescue_launch",
+    "electric_taxi"
+  ],
+  "metocean_rules": true,
+  "workshops": {
+    "fabrication": 2
+  },
+  "drying_berths": true,
+  "tide_record": "experiments/data/cascais_tide_record.csv.gz"
+}

@@ -1,0 +1,386 @@
+{
+  "title": "Mondego • public small-craft production benchmarks",
+  "as_of": "2026-12-17",
+  "scope": "Selected public records. Check for overlap with calibration and test records before use. This is not a complete yard order book. Null means an unidentified or insufficiently precise value, never zero. Calendar days are exclusive of the first date. There are no direct observations of berth occupancy, waiting caused by waves, or dispatching rules.",
+  "orders": [
+    {
+      "builder": "Safehaven Marine",
+      "vessel": "Port Láirge",
+      "design": "Interceptor 48",
+      "client": "Port of Waterford",
+      "length_m": 15,
+      "builder_pilot_boat_number": 48,
+      "contract": "2020-09-15",
+      "launched_by_announcement": "2021-10-14",
+      "received": "2021-11-19",
+      "elapsed_days": 430,
+      "note": "Contract conclusion from an OJS mirror. The port describes commissioning the project in 2019. Receipt followed trials. Announcement date is an upper bound on launch date.",
+      "sources": [
+        "W1",
+        "W2",
+        "W3"
+      ]
+    },
+    {
+      "builder": "Safehaven Marine",
+      "vessel": "CTE Celso Madeira",
+      "design": "Interceptor 48",
+      "client": "Port of Sines",
+      "length_m": 15,
+      "builder_pilot_boat_number": 49,
+      "contract": null,
+      "contract_candidates": [
+        {
+          "date": "2020-09-09",
+          "source": "S1"
+        },
+        {
+          "date": "2020-10",
+          "source": "S2"
+        }
+      ],
+      "trials_month": "2021-12",
+      "received": null,
+      "delivery_period": "early January 2022",
+      "elapsed_days": null,
+      "note": "Different signing dates reported. The procurement mirror gives a 456-day performance period. Verify execution start and amendments before interpreting lateness. Do not assign a day to delivery.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "builder": "Safehaven Marine",
+      "vessel": "Balblair",
+      "design": "Interceptor 48",
+      "client": "Port of Cromarty Firth",
+      "builder_pilot_boat_number": 50,
+      "contract": "2020-10-15",
+      "pre_delivery_trials_publication": "2022-04-06",
+      "delivered_by_announcement": "2022-06-04",
+      "received": null,
+      "elapsed_days": null,
+      "note": "A port release reported pre-delivery trials. The builder had announced delivery by 4 June. These are publication dates, not exact event dates.",
+      "sources": [
+        "B1",
+        "B2",
+        "B3"
+      ]
+    },
+    {
+      "builder": "Arsenal do Alfeite",
+      "vessel": "First L150-SV in a two-boat contract",
+      "client": "Portuguese Navy",
+      "length_m": 15,
+      "contract": "2017-02-21",
+      "received": "2021-12-16",
+      "elapsed_days": 1759,
+      "note": "First boat from a two-boat agreement. Disrupted commissioning during the pandemic. Analyse separately as a stress case. Handover is not an observation of normal production time.",
+      "sources": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ]
+    }
+  ],
+  "rnli": {
+    "facility": "RNLI All-weather Lifeboat Centre, Poole",
+    "design": "Shannon",
+    "length_m": 13.6,
+    "number_of_boat_halls": 2,
+    "identified_hull_fitout_slots": 2,
+    "caveat": "Indoor fit-out positions are not afloat berths. Reference durations are descriptive. A published overall figure of 17 months is kept separate from the sum of listed stages. The final phase includes launch and acceptance trials. Annual output and station dates may refer to the same hulls.",
+    "reported_overall_months": 17,
+    "stages": [
+      {
+        "stage": "Composite 1",
+        "weeks": 12
+      },
+      {
+        "stage": "Composite 2",
+        "weeks": 12
+      },
+      {
+        "stage": "Painting",
+        "weeks": 7
+      },
+      {
+        "stage": "Fit-out 1",
+        "weeks": 12
+      },
+      {
+        "stage": "Fit-out 2",
+        "weeks": 12
+      },
+      {
+        "stage": "Launch and trials",
+        "weeks": 7
+      }
+    ],
+    "sources": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "annual": [
+      {
+        "year": 2022,
+        "new_shannons": 4,
+        "all_weather_refits": null,
+        "source": "R4",
+        "note": "Organisation-wide count of new Shannons."
+      },
+      {
+        "year": 2023,
+        "new_shannons": 4,
+        "all_weather_refits": 9,
+        "stations": [
+          "New Quay",
+          "Whitby",
+          "Anstruther",
+          "Oban"
+        ],
+        "source": "R5"
+      },
+      {
+        "year": 2024,
+        "new_shannons": 4,
+        "all_weather_refits": 7,
+        "stations": [
+          "Arklow",
+          "Barry Dock",
+          "Clacton-on-Sea",
+          "Hartlepool"
+        ],
+        "source": "R6"
+      },
+      {
+        "year": 2025,
+        "new_shannons": 4,
+        "all_weather_refits": null,
+        "stations": [
+          "Falmouth",
+          "Kilkeel",
+          "Larne",
+          "Troon"
+        ],
+        "source": "R7",
+        "note": "Maintenance and repair across asset types are not a comparable refit count."
+      }
+    ],
+    "arrival_caveat": "First launch to station arrival may include commissioning, trials, training, transport and waiting. Do not equate to delivery, berth occupation or weather delay.",
+    "observations": [
+      {
+        "station": "Whitby",
+        "first_launch": "2023-04-04",
+        "arrival_at_station": "2023-06-11",
+        "elapsed_days": 68,
+        "sources": [
+          "R8",
+          "R9"
+        ]
+      },
+      {
+        "station": "Falmouth",
+        "first_launch": "2025-04-22",
+        "arrival_at_station": "2025-06-27",
+        "elapsed_days": 66,
+        "sources": [
+          "R10",
+          "R11"
+        ]
+      },
+      {
+        "station": "Kilkeel",
+        "first_launch": "2025-07-22",
+        "arrival_at_station": "2025-12-17",
+        "elapsed_days": 148,
+        "sources": [
+          "R12",
+          "R13"
+        ]
+      }
+    ]
+  },
+  "canada": {
+    "programme": "Canadian Coast Guard, Bay class",
+    "length_m": 19,
+    "yards": [
+      "Chantier Naval Forillon",
+      "Hike Metal Products"
+    ],
+    "built_per_yard": 10,
+    "initial_contracts_announced": "2015-07-10",
+    "note": "Two yards combined. The programme included options. The initial contract announcement does not begin a separate lead time for each boat. Above the 6–16 m main portfolio. Compare annual deliveries only.",
+    "sources": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "delivery_and_acceptance_by_year": {
+      "2017": [
+        "Pennant Bay",
+        "Baie de Plaisance"
+      ],
+      "2018": [
+        "McIntyre Bay",
+        "Pachena Bay"
+      ],
+      "2019": [
+        "Sacred Bay",
+        "Conception Bay"
+      ],
+      "2020": [
+        "Cadboro Bay",
+        "Florencia Bay"
+      ],
+      "2021": [
+        "Hare Bay",
+        "La Poile Bay"
+      ],
+      "2022": [
+        "Gabarus Bay",
+        "Chedabucto Bay",
+        "Shediac Bay",
+        "Chignecto Bay"
+      ],
+      "2023": [
+        "Barrington Bay",
+        "Baie des Chaleurs"
+      ],
+      "2024": [
+        "Groswater Bay",
+        "Cascumpec Bay"
+      ],
+      "2025": [
+        "Baie de Gaspé",
+        "Mira Bay"
+      ]
+    }
+  },
+  "sources": {
+    "W1": {
+      "label": "Waterford • OJS 2020/S 218-535075 via OpenProcurements",
+      "url": "https://ie.openprocurements.com/tender/2019-pqq-re-purchase-of-a-pilot-boat/"
+    },
+    "W2": {
+      "label": "Safehaven • Port Láirge launch announcement",
+      "url": "https://www.safehavenmarine.com/single-post/safehaven-marine-launch-port-l%C3%A1irge-a-new-15m-interceptor-48-pilot-for-the-port-of-waterford"
+    },
+    "W3": {
+      "label": "Port of Waterford • receipt after sea trials",
+      "url": "https://www.portofwaterford.com/2021/11/19/new-pilot-boat-port-lairge-received-by-port-of-waterford/"
+    },
+    "S1": {
+      "label": "Sines • procurement mirror, record 7191880",
+      "url": "https://contribuinte.pt/contratos/contrato/7191880/aquisicao-de-bens-moveis-aquisicao-de-uma-lancha-de-pilotos"
+    },
+    "S2": {
+      "label": "Apibarra • alternative signing month",
+      "url": "https://apibarra.pt/2021/01/26/porto-de-sines-adquire-nova-lancha-de-pilotos/"
+    },
+    "S3": {
+      "label": "Afloat • Sines trials in December",
+      "url": "https://afloat.ie/resources/safehaven-marine/item/53150-safehaven-marine-put-finishing-touches-on-new-pilot-boat-for-portuguese-port"
+    },
+    "S4": {
+      "label": "Safehaven • CTE Celso Madeira delivery",
+      "url": "https://www.safehavenmarine.com/single-post/safehaven-marine-supply-new-interceptor-48-pilot-boat-to-the-port-of-sines-in-portugal"
+    },
+    "B1": {
+      "label": "Public Contracts Scotland • JAN467929, section V.2",
+      "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=JAN467929"
+    },
+    "B2": {
+      "label": "Port of Cromarty Firth • pre-delivery trials",
+      "url": "https://pocf.co.uk/2022/04/06/youve-gotta-roll-with-it-ports-new-pilot-vessel-put-through-its-paces-in-heavy-seas/"
+    },
+    "B3": {
+      "label": "Safehaven • Balblair delivery announcement",
+      "url": "https://www.safehavenmarine.com/single-post/safehaven-marine-supply-2nd-interceptor-48-pilot-boat-to-port-of-cromarty-firth-scotland"
+    },
+    "P1": {
+      "label": "Autoridade Marítima Nacional • two L150-SV vessels",
+      "url": "https://www.amn.pt/Media/Paginas/DetalheNoticia.aspx?nid=1461"
+    },
+    "P2": {
+      "label": "Arsenal do Alfeite • 2020 annual report, p. 112",
+      "url": "https://www.arsenal-alfeite.pt/wordpress/wp-content/uploads/2022/04/file267_pt.pdf#page=112"
+    },
+    "P3": {
+      "label": "Arsenal do Alfeite • 2021 annual report, p. 74",
+      "url": "https://www.arsenal-alfeite.pt/wordpress/wp-content/uploads/2022/10/Rel_contas2021.pdf#page=74"
+    },
+    "P4": {
+      "label": "Marinha Portuguesa • 15 m rescue boat handover",
+      "url": "https://www.marinha.pt/pt/media-center/Noticias/Paginas/Embarca%C3%A7%C3%A3o-Salva-vidas-totalmente-constru%C3%ADda-na-Arsenal-do-Alfeite-entregue-%C3%A0-Marinha.aspx"
+    },
+    "R1": {
+      "label": "RNLI • Shannon specifications",
+      "url": "https://rnli.org/what-we-do/lifeboats-and-stations/our-lifeboat-fleet/shannon-class-lifeboat"
+    },
+    "R2": {
+      "label": "RNLI • six production phases, July 2024",
+      "url": "https://rnli.org/magazine/magazine-featured-list/2024/july/how-to-build-a-shannon-class-lifeboat"
+    },
+    "R3": {
+      "label": "RNLI • Poole facility and hull fit-out stations",
+      "url": "https://rnli.org/what-we-do/lifeboats-and-stations/building-our-lifeboats/all-weather-lifeboat-centre"
+    },
+    "R4": {
+      "label": "RNLI • 2022 annual report, p. 5",
+      "url": "https://rnli.org/-/media/rnli/downloads/about_us/rnli_annual_report_and_accounts_2022.pdf#page=5"
+    },
+    "R5": {
+      "label": "RNLI • 2023 annual report, p. 12",
+      "url": "https://supporttool.rnli.org/-/media/rnli/downloads/about_us/rnli_annual_report_and_accounts_2023.pdf#page=12"
+    },
+    "R6": {
+      "label": "RNLI • 2024 annual report, p. 12",
+      "url": "https://rnli.org/-/media/rnli/downloads/agm/2025/annual_report_and_accounts_2024.pdf?rev=6c657c31f3cf455fbb3854b929a2e800#page=12"
+    },
+    "R7": {
+      "label": "RNLI • 2025 annual report, p. 9",
+      "url": "https://rnli.org/-/media/rnli/downloads/agm/2026/251319750_ara_report_and_accounts_draft_am_v8_aw_protected.pdf?rev=1e1c46c8b5de4235bbc94f1fa8a24081#page=9"
+    },
+    "R8": {
+      "label": "RNLI • Whitby first launch",
+      "url": "https://rnli.org/news-and-media/2023/april/07/ringing-the-bell-for-whitby-rnlis-new-launch-a-memory-lifeboat"
+    },
+    "R9": {
+      "label": "RNLI • Whitby arrival",
+      "url": "https://rnli.org/news-and-media/2023/june/11/a-warm-welcome-in-whitby-for-the-new-launch-a-memory-lifeboat"
+    },
+    "R10": {
+      "label": "RNLI • Falmouth first launch",
+      "url": "https://rnli.org/news-and-media/2025/may/02/falmouth-rnli-new-shannon-class-lifeboat-is-launched"
+    },
+    "R11": {
+      "label": "RNLI • Falmouth station record",
+      "url": "https://rnli.org/find-my-nearest/lifeboat-stations/falmouth-lifeboat-station/falmouth-lifeboats"
+    },
+    "R12": {
+      "label": "RNLI • Kilkeel first launch",
+      "url": "https://rnli.org/news-and-media/2025/july/23/kilkeel-rnli-attend-bell-ringing-ceremony-for-new-shannon-class-lifeboat"
+    },
+    "R13": {
+      "label": "RNLI • Kilkeel arrival",
+      "url": "https://rnli.org/news-and-media/2025/december/18/kilkeel-and-newcastle-rnli-lifeboats-donor-makes-station-visit"
+    },
+    "C1": {
+      "label": "Canada • 20 deliveries and acceptances by year",
+      "url": "https://www.canada.ca/en/public-services-procurement/services/acquisitions/defence-marine/national-shipbuilding-strategy/projects/small-vessels/search-rescue-lifeboats.html"
+    },
+    "C2": {
+      "label": "Canadian Coast Guard • Bay class length",
+      "url": "https://www.canada.ca/en/canadian-coast-guard/news/2019/07/high-endurance-search-and-rescue-lifeboats-bay-class.html"
+    },
+    "C3": {
+      "label": "Canada • contract announcements for the two yards",
+      "url": "https://www.canada.ca/en/news/archive/2015/07/harper-government-announces-two-high-value-contracts-under-nsps.html"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "before": {
+    "bay": 0,
+    "day": 22,
+    "engine_installed": false,
+    "location": "dock",
+    "weather": "strong_winds"
+  },
+  "crane": 1,
+  "end_hour": 10,
+  "forecast_day": 23,
+  "held": {
+    "bay": 0,
+    "day": 23,
+    "engine_installed": false,
+    "location": "dock",
+    "weather": "storm"
+  },
+  "installed": {
+    "bay": 0,
+    "day": 24,
+    "engine_installed": true,
+    "location": "dock",
+    "weather": "clear"
+  },
+  "start_hour": 8
+}

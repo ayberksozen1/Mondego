@@ -1,0 +1,15 @@
+{
+  "name": "Seasonal scheduling study with the marine rules and days classed by the gusts of the working shift",
+  "ruleset": "simulation",
+  "opening_cash_eur": 2500000,
+  "source": "As seasonal_metocean.json, with each CERRA day's gust taken as the maximum of the hourly gusts from 08:00 to 16:00 local time, the 8-hour shift, instead of the 24-hour maximum; Figueira da Foz, 1991-2020, retrieved through Open-Meteo",
+  "horizon_days": 1716,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "metocean_rules": true,
+  "weather_record": "experiments/data/figueira_weather_shift_gusts.csv",
+  "workshops": {
+    "fabrication": 2
+  }
+}

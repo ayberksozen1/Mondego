@@ -1,0 +1,16 @@
+{
+  "name": "Seasonal scheduling study with the marine rules, a wave hindcast and a strict sea-trial wave limit, run to completion",
+  "ruleset": "simulation",
+  "opening_cash_eur": 1000000000,
+  "source": "As seasonal_metocean_waves_trial_ittc.json (each vessel's ITTC speed-trial limit, daily wave maxima), with EUR 1,000 million of opening cash and a horizon of 6,000 days so that runs can deliver every order (PROTOCOL.md, decision 35)",
+  "horizon_days": 6000,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "metocean_rules": true,
+  "wave_record": "experiments/data/figueira_waves.csv",
+  "trial_wave_limit_m": "ittc",
+  "workshops": {
+    "fabrication": 2
+  }
+}

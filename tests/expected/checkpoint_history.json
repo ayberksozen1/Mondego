@@ -1,0 +1,7 @@
+{
+  "later_branch": [7, 6, 5],
+  "replacement_manual_ancestors": [8, 7, 6],
+  "restored_manual_ancestors": [4, 3, 2],
+  "resumed_branch": [5, 4, 3],
+  "resumed_salary": "improved"
+}

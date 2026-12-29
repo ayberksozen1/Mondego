@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.ruff_cache/
+
+# Builds: build.py --release-dir dist, and setuptools
+dist/
+build/
+
+# Results of the experiment scripts and of tests/run_all.py --logs
+results/
+test-logs/

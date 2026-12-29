@@ -1,0 +1,52 @@
+{
+  "basic_yard": {
+    "day": 1,
+    "fields": 123,
+    "sha256": "4fe4f16993de8cf767991d99d5ded3a2097b87d31066c2190cf68908494dfc61"
+  },
+  "developer": {
+    "day": 1,
+    "fields": 130,
+    "sha256": "af422040a8f4a765561c963be3bed0ea8c476043dd0fba3f7f52c5756bcce1be"
+  },
+  "drydock": {
+    "day": 328,
+    "fields": 132,
+    "sha256": "209b216a2afdb8faf2c0cbd5e3497a9b2af8e0a0c6e3deeb326f5c0b56ae80bf"
+  },
+  "free": {
+    "day": 1,
+    "fields": 128,
+    "sha256": "fc2875672cf1201266e03b16a9bf124a6d81fe46134d49d237389f5b7a455a27"
+  },
+  "handover": {
+    "day": 389,
+    "fields": 131,
+    "sha256": "f9944069ea1873626e96fd7f7f63d9f6a177bb895e28b75360e700c6a0e9e0d9"
+  },
+  "pending_orders": {
+    "day": 22,
+    "fields": 141,
+    "sha256": "ec11a5385a8d3e05e0420392e608c2a52d80e73785937bcc7960d4afeca3cf01"
+  },
+  "refit_relaunch": {
+    "day": 502,
+    "fields": 131,
+    "sha256": "ef70570c632494b3ad2e7763964415846f9e0ac0d870cff290eebff988cc2566"
+  },
+  "research": {
+    "day": 328,
+    "fields": 133,
+    "sha256": "edba0b07480835cdf8793d9e25f0bc4ce613632b8982b4dff6c365859c1dc65b"
+  },
+  "storm_engine": {
+    "day": 22,
+    "fields": 131,
+    "sha256": "b40c144f128fe033b9dec03531835ae390154a64a70fae83bd5ad238329e7f1d"
+  },
+  "timed": {
+    "day": 1,
+    "fields": 130,
+    "sha256": "d7a33c710cca7c6652b2f8e8bd555ebc00bbfc4f57360ae9d4c3f1842648e54b"
+  }
+}

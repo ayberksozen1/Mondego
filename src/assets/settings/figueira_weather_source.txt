@@ -1,0 +1,29 @@
+Mondego | Figueira da Foz seasonal weather data
+
+The accompanying CSV contains daily values from the Copernicus Climate
+Change Service (C3S) European Regional Reanalysis (CERRA), retrieved and
+aggregated by Open-Meteo. The regional model has 5.5 km grid spacing.
+Dataset: https://doi.org/10.24381/cds.622a565a
+Weather data service: https://open-meteo.com/en/docs/historical-weather-api
+Data licence: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Attribution: Contains modified Copernicus Climate Change Service
+information, 1991-2020. Neither the European Commission nor ECMWF is
+responsible for any use that may be made of the Copernicus information
+or data it contains.
+
+Requested point: 40.15 N, 8.86 W, Figueira da Foz, Portugal.
+Returned grid cell: 40.170544 N, 8.867340 W. Local time: Europe/Lisbon.
+Period: 1991-01-01 to 2020-12-31. The CSV retains 10,957 complete daily
+records. The daily temperature maximum for 2009-12-31 was missing.
+The source JSON was converted to CSV and columns were renamed. Daily
+precipitation is the total water equivalent. Snowfall is in centimetres.
+Daily gust is the maximum 10 m gust. Cloud cover is the daily mean.
+Archive query:
+https://archive-api.open-meteo.com/v1/archive?latitude=40.15&longitude=-8.86&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_max,precipitation_sum,cloud_cover_mean,wind_gusts_10m_max,snowfall_sum&models=cerra&timezone=Europe%2FLisbon
+
+Fog uses a separate observational reference: Barra do Mondego station,
+1954-1980, reported in the Port of Figueira da Foz environmental study,
+table 4.27. Seasonal frequencies refer to days with at least one fog
+episode. The observations provide no start or end times for those episodes.
+https://siaia.apambiente.pt/AIADOC/AIA3301/volume.ii_relatorio.sintese201995125730.pdf#page=127

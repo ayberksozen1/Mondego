@@ -1,0 +1,83 @@
+{
+  "project_id": 263,
+  "vessel_type": "superyacht_55",
+  "accepted_day": 304,
+  "float_out_day": 379,
+  "acceptance_revision": 1,
+  "acceptance_day": 389,
+  "acceptance_passed": true,
+  "delivered_day": 389,
+  "completed_before": 13,
+  "completed_after": 14,
+  "second_handover_accepted": false,
+  "invoices_before": 1,
+  "invoices_after": 2,
+  "cash_at_issue": 6782412.09,
+  "invoice_at_issue": {
+    "amount": 7248750.0,
+    "issued": 389,
+    "due": 390,
+    "settlement": 396,
+    "paid_day": 0
+  },
+  "cash_receipts": 1,
+  "paid_day": 394,
+  "ledger": [
+    {
+      "day": 390,
+      "income": 0.0,
+      "expense": 7001.08,
+      "closing_cash": 6775411.01,
+      "paid_day": 0
+    },
+    {
+      "day": 391,
+      "income": 0.0,
+      "expense": 7001.08,
+      "closing_cash": 6768409.93,
+      "paid_day": 0
+    },
+    {
+      "day": 392,
+      "income": 0.0,
+      "expense": 7001.08,
+      "closing_cash": 6761408.85,
+      "paid_day": 0
+    },
+    {
+      "day": 393,
+      "income": 0.0,
+      "expense": 7001.08,
+      "closing_cash": 6754407.77,
+      "paid_day": 0
+    },
+    {
+      "day": 394,
+      "income": 7248750.0,
+      "expense": 7001.08,
+      "closing_cash": 13996156.69,
+      "paid_day": 394
+    },
+    {
+      "day": 395,
+      "income": 0.0,
+      "expense": 7001.08,
+      "closing_cash": 13989155.61,
+      "paid_day": 394
+    },
+    {
+      "day": 396,
+      "income": 0.0,
+      "expense": 7001.08,
+      "closing_cash": 13982154.53,
+      "paid_day": 394
+    },
+    {
+      "day": 397,
+      "income": 0.0,
+      "expense": 7001.08,
+      "closing_cash": 13975153.45,
+      "paid_day": 394
+    }
+  ]
+}

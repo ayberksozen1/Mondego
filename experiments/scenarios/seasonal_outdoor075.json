@@ -1,0 +1,14 @@
+{
+  "name": "Seasonal scheduling study, weather losses scaled by 0.75 (share of outdoor work, decision 26)",
+  "ruleset": "simulation",
+  "opening_cash_eur": 2500000,
+  "source": "As seasonal_scheduling.json, with every weather state's loss of production scaled, for the share of the work exposed to the weather (PROTOCOL.md, decision 26)",
+  "horizon_days": 1716,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "workshops": {
+    "fabrication": 2
+  },
+  "weather_loss_scale": 0.75
+}

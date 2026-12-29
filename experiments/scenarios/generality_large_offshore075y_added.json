@@ -1,0 +1,31 @@
+{
+  "name": "12 orders of the designs of 10 to 20 m, with a position and a station more; offshore waves, sea-trial limit 0.75 m, whole reanalysis years (entry 56)",
+  "ruleset": "simulation",
+  "opening_cash_eur": 1000000000,
+  "source": "As seasonal_metocean_waves_hourly_limit075.json under EDD, with the changes named (PROTOCOL.md, entry 56)",
+  "horizon_days": 6000,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "metocean_rules": true,
+  "wave_record": "experiments/data/figueira_waves.csv",
+  "workshops": {
+    "fabrication": 3
+  },
+  "wave_record_hourly": "experiments/data/figueira_waves_hourly.csv.gz",
+  "trial_window_hours": 4,
+  "trial_wave_limit_m": 0.75,
+  "portfolio_vessels": [
+    "fishing",
+    "rescue_launch",
+    "patrol",
+    "steel_workboat",
+    "yacht",
+    "coastal_ferry"
+  ],
+  "weather_sequence": "historical_years",
+  "rules": [
+    "edd"
+  ],
+  "slipways": 3
+}

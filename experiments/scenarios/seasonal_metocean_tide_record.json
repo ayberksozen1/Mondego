@@ -1,0 +1,15 @@
+{
+  "name": "Seasonal scheduling study with the marine rules, with the measured tide of Cascais",
+  "ruleset": "simulation",
+  "opening_cash_eur": 2500000,
+  "source": "Synthetic order portfolio of 22 vessels; daily weather drawn from the CERRA reanalysis days of each season at Figueira da Foz, 1991-2020; tide windows, sea trials and storms switched on; the tide is the hourly sea level measured at Cascais (UHSLC station 209, 1991-2005, years with at least 90 % of hours, gaps filled with the prediction, each year set to the model mean water)",
+  "horizon_days": 1716,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "metocean_rules": true,
+  "workshops": {
+    "fabrication": 2
+  },
+  "tide_record": "experiments/data/cascais_tide_record.csv.gz"
+}

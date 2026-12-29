@@ -1,0 +1,127 @@
+{
+  "seed": 42,
+  "difficulty": "normal",
+  "stranded": {
+    "day": 2,
+    "on_hand": 0,
+    "value": 0,
+    "quality": 85.0,
+    "incoming": 0,
+    "forecast": {
+      "status": "waiting",
+      "repair_day": null,
+      "hold_hours": 8
+    },
+    "available_hours": 0
+  },
+  "orders": [
+    {
+      "ordered_day": 2,
+      "arrival": 4,
+      "supplier": "reliable",
+      "cost": 1645.0
+    },
+    {
+      "ordered_day": 3,
+      "arrival": 4,
+      "supplier": "fast",
+      "cost": 1973.39
+    }
+  ],
+  "waiting": {
+    "day": 3,
+    "on_hand": 0,
+    "value": 0,
+    "quality": 85.0,
+    "incoming": 2,
+    "forecast": {
+      "status": "waiting",
+      "repair_day": 4,
+      "hold_hours": 8
+    },
+    "available_hours": 0
+  },
+  "receipts": [
+    {
+      "day": 4,
+      "supplier": "reliable",
+      "key": "crane_spare",
+      "accepted": 1,
+      "rejected": 0,
+      "quality": 96
+    },
+    {
+      "day": 4,
+      "supplier": "fast",
+      "key": "crane_spare",
+      "accepted": 1,
+      "rejected": 0,
+      "quality": 86
+    }
+  ],
+  "first_repair": {
+    "day": 4,
+    "on_hand": 1,
+    "value": 1809.2,
+    "quality": 91.0,
+    "incoming": 0,
+    "forecast": {
+      "status": "repaired",
+      "repair_day": 4,
+      "hold_hours": 2
+    },
+    "available_hours": 6
+  },
+  "last_repair": {
+    "day": 5,
+    "on_hand": 0,
+    "value": 0.0,
+    "quality": 91.0,
+    "incoming": 0,
+    "forecast": {
+      "status": "repaired",
+      "repair_day": 5,
+      "hold_hours": 2
+    },
+    "available_hours": 6
+  },
+  "following": {
+    "day": 6,
+    "on_hand": 0,
+    "value": 0.0,
+    "quality": 91.0,
+    "incoming": 0,
+    "forecast": {
+      "status": "repaired",
+      "repair_day": 5,
+      "hold_hours": 0
+    },
+    "available_hours": 8
+  },
+  "events": [
+    {
+      "day": 2,
+      "kind": "crane_breakdown",
+      "quantity": 8,
+      "resource": ""
+    },
+    {
+      "day": 4,
+      "kind": "crane_repair",
+      "quantity": 2,
+      "resource": "crane_spare"
+    },
+    {
+      "day": 5,
+      "kind": "crane_repair",
+      "quantity": 2,
+      "resource": "crane_spare"
+    },
+    {
+      "day": 5,
+      "kind": "crane_breakdown",
+      "quantity": 2,
+      "resource": ""
+    }
+  ]
+}

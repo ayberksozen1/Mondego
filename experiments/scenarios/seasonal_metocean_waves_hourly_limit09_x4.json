@@ -1,0 +1,22 @@
+{
+  "name": "Lighter load (arrivals spread fourfold), ERA5-Ocean hourly trial windows, sea-trial limit 0.9 m, two slipway positions, EDD (decision 45)",
+  "ruleset": "simulation",
+  "opening_cash_eur": 1000000000,
+  "source": "As seasonal_metocean_waves_hourly_limit09.json, with order_arrival_stretch 4 (as seasonal_arrivals_x4.json), a horizon of 6,000 days, EUR 1,000 million and EDD alone (PROTOCOL.md, decision 45)",
+  "horizon_days": 6000,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "metocean_rules": true,
+  "wave_record": "experiments/data/figueira_waves.csv",
+  "workshops": {
+    "fabrication": 2
+  },
+  "wave_record_hourly": "experiments/data/figueira_waves_hourly.csv.gz",
+  "trial_window_hours": 4,
+  "trial_wave_limit_m": 0.9,
+  "order_arrival_stretch": 4,
+  "rules": [
+    "edd"
+  ]
+}

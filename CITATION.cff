@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+type: software
+title: "Mondego: a reproducible simulation of weather- and tide-constrained marine operations in a multi-project shipyard, with an interactive 3D client"
+version: "1.0.0"
+date-released: "2026-12-15"
+license: MIT
+abstract: >-
+  Mondego is an open discrete-day simulation of a small multi-project shipyard at Figueira
+  da Foz, Portugal, in which launches, dry-dock float-outs, heavy lifts and sea trials can start
+  only within weather and tide windows while one workforce, the slipway, the outfitting berths,
+  the crane and the workshops serve every project. Daily weather is resampled from the CERRA
+  reanalysis, the tide is matched to the port's tables, build durations are calibrated to open
+  records, and every run replays exactly from a seed. The model runs without the 3D client and
+  drives paired experiments that weigh the weather and the tide against dispatching rules and
+  capacity; a Panda3D client lets a person take the same decisions and is the basis of a future
+  serious game for teaching shipyard production management.
+keywords:
+  - shipbuilding
+  - shipyard
+  - marine operations
+  - weather windows
+  - tides
+  - discrete-time simulation
+  - scheduling
+  - reproducibility
+  - production planning
+  - serious game
+authors:
+  - family-names: "Sözen"
+    given-names: "Ayberk"
+    email: "ayberk.sozen@dec.uc.pt"
+    orcid: "https://orcid.org/0000-0002-9657-5567"
+    affiliation: "University of Coimbra, ISISE, ARISE, Department of Civil Engineering, Coimbra, Portugal"

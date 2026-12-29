@@ -1,0 +1,95 @@
+{
+  "seed": 42,
+  "difficulty": "normal",
+  "booking": {
+    "day": 2,
+    "projects": [
+      1,
+      11
+    ]
+  },
+  "recommended_changes": [
+    [
+      "Welding",
+      2
+    ],
+    [
+      "Composites",
+      1
+    ],
+    [
+      "Mechanical",
+      2
+    ],
+    [
+      "Electrical",
+      1
+    ],
+    [
+      "Carpentry",
+      1
+    ],
+    [
+      "Naval architect",
+      1
+    ]
+  ],
+  "first_shift": {
+    "day": 2,
+    "rosters": [
+      {
+        "id": 1,
+        "workers": 7,
+        "engineer": true,
+        "trades": {
+          "hull": 2,
+          "laminate": 1,
+          "mechanical": 2,
+          "electrical": 1,
+          "carpentry": 1
+        }
+      },
+      {
+        "id": 11,
+        "workers": 1,
+        "engineer": true,
+        "trades": {
+          "laminate": 1
+        }
+      }
+    ],
+    "crew_changes": 1,
+    "work_hours": [
+      56.0,
+      0.0
+    ],
+    "wages": [
+      1240.0,
+      400.0
+    ],
+    "cash": 491592.3
+  },
+  "following": {
+    "day": 3,
+    "proposed_workers": 8,
+    "assigned_workers": 7,
+    "free_workers": 1,
+    "crew_changes": 0
+  },
+  "fire": {
+    "day": 2,
+    "crew_changes": 0,
+    "lost_hours": 8,
+    "cash": 489137.85,
+    "fire_days": 3,
+    "strike": false
+  },
+  "strike": {
+    "day": 7,
+    "crew_changes": 0,
+    "lost_hours": 50,
+    "cash": 467696.55,
+    "fire_days": 0,
+    "strike": true
+  }
+}

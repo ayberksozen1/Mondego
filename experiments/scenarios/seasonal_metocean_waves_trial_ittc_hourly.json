@@ -1,0 +1,18 @@
+{
+  "name": "Seasonal scheduling study with the marine rules, a wave hindcast, strict sea-trial wave limits and hourly trial windows",
+  "ruleset": "simulation",
+  "opening_cash_eur": 2500000,
+  "source": "As seasonal_metocean_waves_trial_ittc.json (ERA5-Ocean daily maxima at 40.0 N, 9.0 W, 1991-2020, and each vessel's ITTC speed-trial limit, 2.25*sqrt(L/100) m), except that a sea trial sails only if the hourly significant wave height of the same record stays under the limit in every hour of a 4-hour window that starts at its departure, within the shift (experiments/data/figueira_waves_hourly.csv.gz)",
+  "horizon_days": 1716,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "metocean_rules": true,
+  "wave_record": "experiments/data/figueira_waves.csv",
+  "trial_wave_limit_m": "ittc",
+  "workshops": {
+    "fabrication": 2
+  },
+  "wave_record_hourly": "experiments/data/figueira_waves_hourly.csv.gz",
+  "trial_window_hours": 4
+}

@@ -1,0 +1,147 @@
+{
+  "cutting": {
+    "cash": 484507.36,
+    "day": 17,
+    "eta": null,
+    "hull_progress": 1.4,
+    "hull_started": true,
+    "incoming": 0,
+    "kit": 0,
+    "materials_cost": 20373.89,
+    "on_hand": 744,
+    "reserved": 0,
+    "short_on_site": 0,
+    "stock_value": 1723.61,
+    "to_order": 0
+  },
+  "difficulty": "normal",
+  "following_shift": {
+    "cash": 481734.4,
+    "day": 18,
+    "eta": null,
+    "hull_progress": 2.793,
+    "hull_started": true,
+    "incoming": 0,
+    "kit": 0,
+    "materials_cost": 20373.89,
+    "on_hand": 744,
+    "reserved": 0,
+    "short_on_site": 0,
+    "stock_value": 1723.61,
+    "to_order": 0
+  },
+  "in_transit": {
+    "cash": 494622.4,
+    "day": 15,
+    "eta": 16,
+    "hull_progress": 0.0,
+    "hull_started": false,
+    "incoming": 5250,
+    "kit": 950,
+    "materials_cost": 3040.0,
+    "on_hand": 0,
+    "reserved": 0,
+    "short_on_site": 5250,
+    "stock_value": 0.0,
+    "to_order": 0
+  },
+  "job_id": 3,
+  "moves": [
+    {
+      "day": 15,
+      "kind": "forklift",
+      "quantity": 950
+    },
+    {
+      "day": 16,
+      "kind": "truck",
+      "quantity": 5250
+    },
+    {
+      "day": 16,
+      "kind": "forklift",
+      "quantity": 5250
+    }
+  ],
+  "ordered": {
+    "cash": 497164.55,
+    "day": 14,
+    "eta": 16,
+    "hull_progress": 0.0,
+    "hull_started": false,
+    "incoming": 5250,
+    "kit": 0,
+    "materials_cost": 0.0,
+    "on_hand": 950,
+    "reserved": 950,
+    "short_on_site": 5250,
+    "stock_value": 3040.0,
+    "to_order": 0
+  },
+  "receipt": {
+    "accepted": 5250,
+    "day": 16,
+    "job_id": 3,
+    "key": "steel",
+    "quality": 96,
+    "rejected": 0,
+    "stage": 0,
+    "supplier": "reliable"
+  },
+  "received": {
+    "cash": 492080.25,
+    "day": 16,
+    "eta": null,
+    "hull_progress": 0.0,
+    "hull_started": false,
+    "incoming": 0,
+    "kit": 6200,
+    "materials_cost": 22097.5,
+    "on_hand": 0,
+    "reserved": 0,
+    "short_on_site": 0,
+    "stock_value": 0.0,
+    "to_order": 0
+  },
+  "recovery": {
+    "drawn": 6200,
+    "lost": 0,
+    "offcuts": 744,
+    "recovered": 744,
+    "reused": 0,
+    "sale_value": 138.88,
+    "scrap": 434,
+    "sold": 0,
+    "used": 5022,
+    "waste": 434
+  },
+  "required_kg": 6200,
+  "seed": 42,
+  "shipment": {
+    "arrival": 16,
+    "cost": 19057.5,
+    "id": 18,
+    "job_id": 3,
+    "key": "steel",
+    "ordered_day": 14,
+    "quantity": 5250,
+    "stage": 0,
+    "supplier": "reliable"
+  },
+  "signed": {
+    "cash": 516222.05,
+    "day": 14,
+    "eta": null,
+    "hull_progress": 0.0,
+    "hull_started": false,
+    "incoming": 0,
+    "kit": 0,
+    "materials_cost": 0.0,
+    "on_hand": 950,
+    "reserved": 0,
+    "short_on_site": 5250,
+    "stock_value": 3040.0,
+    "to_order": 5250
+  },
+  "vessel": "steel_workboat"
+}

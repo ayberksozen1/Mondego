@@ -1,0 +1,124 @@
+{
+  "months": 55,
+  "winter_months": 27,
+  "records": {
+    "offshore": {
+      "under_11m": {
+        "recorded_days": 447,
+        "limit_m": 2.3,
+        "model_days": 443,
+        "spearman_all": 0.95,
+        "spearman_october_to_march": 0.87,
+        "mean_abs_difference_days": 1.6
+      },
+      "under_35m": {
+        "recorded_days": 219,
+        "limit_m": 2.9,
+        "model_days": 224,
+        "spearman_all": 0.92,
+        "spearman_october_to_march": 0.87,
+        "mean_abs_difference_days": 1.3
+      },
+      "closed": {
+        "recorded_days": 75,
+        "limit_m": 3.75,
+        "model_days": 73,
+        "spearman_all": 0.87,
+        "spearman_october_to_march": 0.81,
+        "mean_abs_difference_days": 0.7
+      },
+      "reference_2.4m": {
+        "model_days": 392,
+        "recorded_days_under_11m": 447,
+        "spearman_all": 0.96
+      }
+    },
+    "nearshore": {
+      "under_11m": {
+        "recorded_days": 447,
+        "limit_m": 1.7,
+        "model_days": 451,
+        "spearman_all": 0.96,
+        "spearman_october_to_march": 0.89,
+        "mean_abs_difference_days": 1.5
+      },
+      "under_35m": {
+        "recorded_days": 219,
+        "limit_m": 2.35,
+        "model_days": 224,
+        "spearman_all": 0.93,
+        "spearman_october_to_march": 0.88,
+        "mean_abs_difference_days": 1.1
+      },
+      "closed": {
+        "recorded_days": 75,
+        "limit_m": 3.1,
+        "model_days": 76,
+        "spearman_all": 0.86,
+        "spearman_october_to_march": 0.83,
+        "mean_abs_difference_days": 0.7
+      },
+      "reference_2.4m": {
+        "model_days": 212,
+        "recorded_days_under_11m": 447,
+        "spearman_all": 0.92
+      }
+    }
+  },
+  "criterion_met": true,
+  "design_limits_m": {
+    "service": 2.3,
+    "fishing": 2.3,
+    "electric": 2.3,
+    "patrol": 2.9,
+    "yacht": 2.9,
+    "steel_workboat": 2.9,
+    "wood_launch": 2.3,
+    "harbor_rib": 2.3,
+    "day_cruiser": 2.3,
+    "rescue_launch": 2.3,
+    "electric_taxi": 2.3
+  },
+  "rows": [
+    {
+      "entry": 59,
+      "whole_years": false,
+      "berths": 2,
+      "wait_days": 0.3,
+      "rho": 0.41,
+      "predicted": "slipway",
+      "base": "bar_state_limits",
+      "added": "bar_state_limits_slipways3"
+    },
+    {
+      "entry": 59,
+      "whole_years": false,
+      "berths": 3,
+      "wait_days": 0.3,
+      "rho": 0.28,
+      "predicted": "slipway",
+      "base": "bar_state_limits",
+      "added": "bar_state_limits_slipways3"
+    },
+    {
+      "entry": 59,
+      "whole_years": true,
+      "berths": 2,
+      "wait_days": 0.7,
+      "rho": 0.42,
+      "predicted": "slipway",
+      "base": "bar_state_limits_years",
+      "added": "bar_state_limits_years_slipways3"
+    },
+    {
+      "entry": 59,
+      "whole_years": true,
+      "berths": 3,
+      "wait_days": 0.7,
+      "rho": 0.28,
+      "predicted": "slipway",
+      "base": "bar_state_limits_years",
+      "added": "bar_state_limits_years_slipways3"
+    }
+  ]
+}

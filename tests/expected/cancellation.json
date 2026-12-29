@@ -1,0 +1,24 @@
+{
+  "advance": 54940.8,
+  "exact_closing_cash": 0.0,
+  "hull_invoice": {
+    "amount": 27470.4,
+    "due": 17,
+    "issued": 15,
+    "paid_day": 17,
+    "settlement": 17
+  },
+  "paid_charge": 93399.36,
+  "price": 109881.6,
+  "refused_cash": 93399.35,
+  "rounding": {
+    "advance": 89399.47,
+    "charge": 119199.29,
+    "closing_cash": 390748.53,
+    "price": 297998.25
+  },
+  "signed_charge": 65928.96,
+  "unpaid_charge": 65928.96,
+  "unpaid_followup_cash": 395612.6,
+  "unpaid_followup_day": 18
+}

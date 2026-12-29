@@ -1,0 +1,14 @@
+{
+    "name": "Seasonal scheduling study with every duration a third longer",
+    "ruleset": "simulation",
+    "opening_cash_eur": 2500000,
+    "source": "Synthetic order portfolio of 22 vessels; daily weather drawn from the CERRA reanalysis days of each season at Figueira da Foz, 1991-2020; time scale 6.3 instead of 4.7, so that the durations are a third longer, as the held-out build records suggest",
+    "horizon_days": 2300,
+    "environment_policy": "restoration",
+    "environmental_inspections": false,
+    "weather_model": "seasonal",
+    "workshops": {
+        "fabrication": 2
+    },
+    "time_scale": 6.3
+}

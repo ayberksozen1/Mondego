@@ -1,0 +1,21 @@
+{
+  "name": "Sea-trial window of 6 hours, limit 0.75 m, 2 positions (entry 58)",
+  "ruleset": "simulation",
+  "opening_cash_eur": 1000000000,
+  "source": "As seasonal_metocean_waves_hourly_limit075.json under EDD, with this window and limit (PROTOCOL.md, entry 58)",
+  "horizon_days": 6000,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "metocean_rules": true,
+  "wave_record": "experiments/data/figueira_waves.csv",
+  "workshops": {
+    "fabrication": 2
+  },
+  "wave_record_hourly": "experiments/data/figueira_waves_hourly.csv.gz",
+  "trial_window_hours": 6,
+  "trial_wave_limit_m": 0.75,
+  "rules": [
+    "edd"
+  ]
+}

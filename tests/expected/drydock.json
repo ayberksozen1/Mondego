@@ -1,0 +1,52 @@
+{
+  "after": {
+    "bay": 3,
+    "day": 329,
+    "float_out_day": 329,
+    "location": "dock",
+    "stage": 4
+  },
+  "after_reload": {
+    "bay": 3,
+    "day": 329,
+    "float_out_day": 329,
+    "location": "dock",
+    "stage": 4
+  },
+  "before": {
+    "bay": 0,
+    "day": 328,
+    "float_out_day": null,
+    "location": "drydock",
+    "stage": 4
+  },
+  "difficulty": "normal",
+  "dock_ready_day": 234,
+  "following_shift": {
+    "bay": 3,
+    "day": 330,
+    "float_out_day": 329,
+    "location": "dock",
+    "stage": 4
+  },
+  "job_id": 224,
+  "move": {
+    "bay": 3,
+    "day": 329,
+    "end_hour": 13,
+    "from_bay": 0,
+    "id": 535,
+    "job_id": 224,
+    "kind": "float_out",
+    "location": "dock",
+    "start_hour": 10
+  },
+  "move_count": 1,
+  "planned_day": 329,
+  "planned_hours": [
+    10,
+    13
+  ],
+  "seed": 73,
+  "vessel": "superyacht_55"
+}

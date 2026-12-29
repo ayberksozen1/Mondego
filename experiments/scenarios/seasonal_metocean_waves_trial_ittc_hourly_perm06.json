@@ -1,0 +1,34 @@
+{
+  "name": "Seasonal scheduling study with the marine rules, hourly trial windows and the length-scaled sea-trial limits shuffled among the designs (permutation 06)",
+  "ruleset": "simulation",
+  "opening_cash_eur": 1000000000,
+  "source": "As seasonal_metocean_waves_trial_ittc_hourly_long.json, with the eleven designs' ITTC-derived limits shuffled among them (permutation 6 of ten, random.Random(38)) and FIFO and EDD only (PROTOCOL.md, decision 38)",
+  "horizon_days": 6000,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "metocean_rules": true,
+  "wave_record": "experiments/data/figueira_waves.csv",
+  "trial_wave_limit_m": {
+    "harbor_rib": 0.78,
+    "service": 0.71,
+    "electric_taxi": 0.55,
+    "wood_launch": 0.67,
+    "day_cruiser": 0.6,
+    "electric": 0.9,
+    "fishing": 0.64,
+    "rescue_launch": 0.62,
+    "patrol": 0.84,
+    "steel_workboat": 0.66,
+    "yacht": 0.73
+  },
+  "workshops": {
+    "fabrication": 2
+  },
+  "wave_record_hourly": "experiments/data/figueira_waves_hourly.csv.gz",
+  "trial_window_hours": 4,
+  "rules": [
+    "fifo",
+    "edd"
+  ]
+}

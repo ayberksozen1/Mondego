@@ -1,0 +1,53 @@
+{
+  "day": 2,
+  "scoped_projects": [
+    13
+  ],
+  "forecast": [
+    {
+      "id": 12,
+      "workers": 1,
+      "engineer": true
+    },
+    {
+      "id": 13,
+      "workers": 3,
+      "engineer": true
+    }
+  ],
+  "selected_crew": {
+    "hull": 2,
+    "laminate": 0,
+    "mechanical": 1,
+    "electrical": 0,
+    "carpentry": 0
+  },
+  "leave": [
+    {
+      "role": "laminate",
+      "kind": "leave",
+      "start": 2,
+      "end": 3
+    }
+  ],
+  "unchecked_present": {
+    "hull": 0,
+    "laminate": 1,
+    "mechanical": 0,
+    "electrical": 0,
+    "carpentry": 0
+  },
+  "crew_changes": 1,
+  "production": [
+    {
+      "id": 12,
+      "work_hours": 8.0,
+      "reason": "production"
+    },
+    {
+      "id": 13,
+      "work_hours": 0.0,
+      "reason": "other"
+    }
+  ]
+}

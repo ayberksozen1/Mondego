@@ -1,0 +1,508 @@
+{
+ "limits": {
+  "position_up_to": 0.65,
+  "berth_from": 0.93
+ },
+ "study_stays": [
+  75.5,
+  30.9
+ ],
+ "yards": {
+  "crew040": {
+   "positions": 2,
+   "slipway_days": 91.6,
+   "berth_days": 35.9
+  },
+  "crew068": {
+   "positions": 2,
+   "slipway_days": 69.0,
+   "berth_days": 29.5
+  }
+ },
+ "rows": [
+  {
+   "entry": 61,
+   "fitted_to": "2023_2024",
+   "limit_m": 0.5,
+   "berths": 2,
+   "open_days_pct": 5.8,
+   "wait_days": 48.9,
+   "rho": 1.06,
+   "predicted": "berth",
+   "base": "seasonal_metocean_waves_hourly_limit05_nearshore_years_fit2023_2024",
+   "added": "seasonal_metocean_waves_hourly_limit05_slipways3_nearshore_years_fit2023_2024",
+   "position_minus_berth": [
+    23.06,
+    12.1
+   ],
+   "seeds": 30,
+   "verdict": "holds"
+  },
+  {
+   "entry": 61,
+   "fitted_to": "2023_2024",
+   "limit_m": 0.5,
+   "berths": 3,
+   "open_days_pct": 5.8,
+   "wait_days": 48.9,
+   "rho": 0.7,
+   "predicted": "open",
+   "base": "seasonal_metocean_waves_hourly_limit05_nearshore_years_fit2023_2024",
+   "added": "seasonal_metocean_waves_hourly_limit05_slipways3_nearshore_years_fit2023_2024",
+   "position_minus_berth": [
+    -28.94,
+    8.27
+   ],
+   "seeds": 30,
+   "verdict": null
+  },
+  {
+   "entry": 61,
+   "fitted_to": "2023_2024",
+   "limit_m": 0.6,
+   "berths": 2,
+   "open_days_pct": 13.1,
+   "wait_days": 25.5,
+   "rho": 0.75,
+   "predicted": "open",
+   "base": "seasonal_metocean_waves_hourly_limit06_nearshore_years_fit2023_2024",
+   "added": "seasonal_metocean_waves_hourly_limit06_slipways3_nearshore_years_fit2023_2024",
+   "position_minus_berth": [
+    -22.48,
+    9.34
+   ],
+   "seeds": 30,
+   "verdict": null
+  },
+  {
+   "entry": 61,
+   "fitted_to": "2023_2024",
+   "limit_m": 0.6,
+   "berths": 3,
+   "open_days_pct": 13.1,
+   "wait_days": 25.5,
+   "rho": 0.5,
+   "predicted": "slipway",
+   "base": "seasonal_metocean_waves_hourly_limit06_nearshore_years_fit2023_2024",
+   "added": "seasonal_metocean_waves_hourly_limit06_slipways3_nearshore_years_fit2023_2024",
+   "position_minus_berth": [
+    -52.07,
+    7.33
+   ],
+   "seeds": 30,
+   "verdict": "holds"
+  },
+  {
+   "entry": 61,
+   "fitted_to": "2023_2025",
+   "limit_m": 0.5,
+   "berths": 2,
+   "open_days_pct": 6.0,
+   "wait_days": 53.3,
+   "rho": 1.11,
+   "predicted": "berth",
+   "base": "seasonal_metocean_waves_hourly_limit05_nearshore_years_fit2023_2025",
+   "added": "seasonal_metocean_waves_hourly_limit05_slipways3_nearshore_years_fit2023_2025",
+   "position_minus_berth": [
+    32.18,
+    9.84
+   ],
+   "seeds": 30,
+   "verdict": "holds"
+  },
+  {
+   "entry": 61,
+   "fitted_to": "2023_2025",
+   "limit_m": 0.5,
+   "berths": 3,
+   "open_days_pct": 6.0,
+   "wait_days": 53.3,
+   "rho": 0.74,
+   "predicted": "open",
+   "base": "seasonal_metocean_waves_hourly_limit05_nearshore_years_fit2023_2025",
+   "added": "seasonal_metocean_waves_hourly_limit05_slipways3_nearshore_years_fit2023_2025",
+   "position_minus_berth": [
+    -26.1,
+    7.8
+   ],
+   "seeds": 30,
+   "verdict": null
+  },
+  {
+   "entry": 61,
+   "fitted_to": "2023_2025",
+   "limit_m": 0.6,
+   "berths": 2,
+   "open_days_pct": 11.4,
+   "wait_days": 27.2,
+   "rho": 0.77,
+   "predicted": "open",
+   "base": "seasonal_metocean_waves_hourly_limit06_nearshore_years_fit2023_2025",
+   "added": "seasonal_metocean_waves_hourly_limit06_slipways3_nearshore_years_fit2023_2025",
+   "position_minus_berth": [
+    -17.5,
+    8.78
+   ],
+   "seeds": 30,
+   "verdict": null
+  },
+  {
+   "entry": 61,
+   "fitted_to": "2023_2025",
+   "limit_m": 0.6,
+   "berths": 3,
+   "open_days_pct": 11.4,
+   "wait_days": 27.2,
+   "rho": 0.51,
+   "predicted": "slipway",
+   "base": "seasonal_metocean_waves_hourly_limit06_nearshore_years_fit2023_2025",
+   "added": "seasonal_metocean_waves_hourly_limit06_slipways3_nearshore_years_fit2023_2025",
+   "position_minus_berth": [
+    -50.6,
+    7.19
+   ],
+   "seeds": 30,
+   "verdict": "holds"
+  },
+  {
+   "entry": 61,
+   "fitted_to": "2024_2025",
+   "limit_m": 0.5,
+   "berths": 2,
+   "open_days_pct": 5.4,
+   "wait_days": 46.1,
+   "rho": 1.02,
+   "predicted": "berth",
+   "base": "seasonal_metocean_waves_hourly_limit05_nearshore_years_fit2024_2025",
+   "added": "seasonal_metocean_waves_hourly_limit05_slipways3_nearshore_years_fit2024_2025",
+   "position_minus_berth": [
+    28.57,
+    12.4
+   ],
+   "seeds": 30,
+   "verdict": "holds"
+  },
+  {
+   "entry": 61,
+   "fitted_to": "2024_2025",
+   "limit_m": 0.5,
+   "berths": 3,
+   "open_days_pct": 5.4,
+   "wait_days": 46.1,
+   "rho": 0.68,
+   "predicted": "open",
+   "base": "seasonal_metocean_waves_hourly_limit05_nearshore_years_fit2024_2025",
+   "added": "seasonal_metocean_waves_hourly_limit05_slipways3_nearshore_years_fit2024_2025",
+   "position_minus_berth": [
+    -30.11,
+    8.69
+   ],
+   "seeds": 30,
+   "verdict": null
+  },
+  {
+   "entry": 61,
+   "fitted_to": "2024_2025",
+   "limit_m": 0.6,
+   "berths": 2,
+   "open_days_pct": 11.0,
+   "wait_days": 27.8,
+   "rho": 0.78,
+   "predicted": "open",
+   "base": "seasonal_metocean_waves_hourly_limit06_nearshore_years_fit2024_2025",
+   "added": "seasonal_metocean_waves_hourly_limit06_slipways3_nearshore_years_fit2024_2025",
+   "position_minus_berth": [
+    -16.61,
+    8.2
+   ],
+   "seeds": 30,
+   "verdict": null
+  },
+  {
+   "entry": 61,
+   "fitted_to": "2024_2025",
+   "limit_m": 0.6,
+   "berths": 3,
+   "open_days_pct": 11.0,
+   "wait_days": 27.8,
+   "rho": 0.52,
+   "predicted": "slipway",
+   "base": "seasonal_metocean_waves_hourly_limit06_nearshore_years_fit2024_2025",
+   "added": "seasonal_metocean_waves_hourly_limit06_slipways3_nearshore_years_fit2024_2025",
+   "position_minus_berth": [
+    -49.3,
+    7.17
+   ],
+   "seeds": 30,
+   "verdict": "holds"
+  },
+  {
+   "entry": 62,
+   "yard": "crew040",
+   "treatment": "offshore24",
+   "waves": "offshore",
+   "limit_m": 2.4,
+   "whole_years": false,
+   "berths": 2,
+   "open_days_pct": 79.0,
+   "wait_days": 0.3,
+   "rho": 0.39,
+   "predicted": "slipway",
+   "base": "generality_crew040_offshore24",
+   "added": "generality_crew040_offshore24_added",
+   "position_minus_berth": [
+    -122.82,
+    5.17
+   ],
+   "seeds": 30,
+   "verdict": "holds"
+  },
+  {
+   "entry": 62,
+   "yard": "crew040",
+   "treatment": "offshore24",
+   "waves": "offshore",
+   "limit_m": 2.4,
+   "whole_years": false,
+   "berths": 3,
+   "open_days_pct": 79.0,
+   "wait_days": 0.3,
+   "rho": 0.26,
+   "predicted": "slipway",
+   "base": "generality_crew040_offshore24",
+   "added": "generality_crew040_offshore24_added",
+   "position_minus_berth": [
+    -126.74,
+    5.0
+   ],
+   "seeds": 30,
+   "verdict": "holds"
+  },
+  {
+   "entry": 62,
+   "yard": "crew040",
+   "treatment": "nearshore06y",
+   "waves": "nearshore",
+   "limit_m": 0.6,
+   "whole_years": true,
+   "berths": 2,
+   "open_days_pct": 11.8,
+   "wait_days": 27.8,
+   "rho": 0.69,
+   "predicted": "open",
+   "base": "generality_crew040_nearshore06y",
+   "added": "generality_crew040_nearshore06y_added",
+   "position_minus_berth": [
+    -69.13,
+    8.43
+   ],
+   "seeds": 30,
+   "verdict": null
+  },
+  {
+   "entry": 62,
+   "yard": "crew040",
+   "treatment": "nearshore06y",
+   "waves": "nearshore",
+   "limit_m": 0.6,
+   "whole_years": true,
+   "berths": 3,
+   "open_days_pct": 11.8,
+   "wait_days": 27.8,
+   "rho": 0.46,
+   "predicted": "slipway",
+   "base": "generality_crew040_nearshore06y",
+   "added": "generality_crew040_nearshore06y_added",
+   "position_minus_berth": [
+    -104.61,
+    7.36
+   ],
+   "seeds": 30,
+   "verdict": "holds"
+  },
+  {
+   "entry": 62,
+   "yard": "crew040",
+   "treatment": "offshore075y",
+   "waves": "offshore",
+   "limit_m": 0.75,
+   "whole_years": true,
+   "berths": 2,
+   "open_days_pct": 3.4,
+   "wait_days": 66.1,
+   "rho": 1.11,
+   "predicted": "berth",
+   "base": "generality_crew040_offshore075y",
+   "added": "generality_crew040_offshore075y_added",
+   "position_minus_berth": [
+    33.49,
+    18.06
+   ],
+   "seeds": 30,
+   "verdict": "holds"
+  },
+  {
+   "entry": 62,
+   "yard": "crew040",
+   "treatment": "offshore075y",
+   "waves": "offshore",
+   "limit_m": 0.75,
+   "whole_years": true,
+   "berths": 3,
+   "open_days_pct": 3.4,
+   "wait_days": 66.1,
+   "rho": 0.74,
+   "predicted": "open",
+   "base": "generality_crew040_offshore075y",
+   "added": "generality_crew040_offshore075y_added",
+   "position_minus_berth": [
+    -52.24,
+    14.49
+   ],
+   "seeds": 30,
+   "verdict": null
+  },
+  {
+   "entry": 62,
+   "yard": "crew068",
+   "treatment": "offshore24",
+   "waves": "offshore",
+   "limit_m": 2.4,
+   "whole_years": false,
+   "berths": 2,
+   "open_days_pct": 79.0,
+   "wait_days": 0.3,
+   "rho": 0.43,
+   "predicted": "slipway",
+   "base": "generality_crew068_offshore24",
+   "added": "generality_crew068_offshore24_added",
+   "position_minus_berth": [
+    -39.35,
+    4.25
+   ],
+   "seeds": 30,
+   "verdict": "holds"
+  },
+  {
+   "entry": 62,
+   "yard": "crew068",
+   "treatment": "offshore24",
+   "waves": "offshore",
+   "limit_m": 2.4,
+   "whole_years": false,
+   "berths": 3,
+   "open_days_pct": 79.0,
+   "wait_days": 0.3,
+   "rho": 0.29,
+   "predicted": "slipway",
+   "base": "generality_crew068_offshore24",
+   "added": "generality_crew068_offshore24_added",
+   "position_minus_berth": [
+    -42.41,
+    3.98
+   ],
+   "seeds": 30,
+   "verdict": "holds"
+  },
+  {
+   "entry": 62,
+   "yard": "crew068",
+   "treatment": "nearshore06y",
+   "waves": "nearshore",
+   "limit_m": 0.6,
+   "whole_years": true,
+   "berths": 2,
+   "open_days_pct": 11.8,
+   "wait_days": 27.8,
+   "rho": 0.83,
+   "predicted": "open",
+   "base": "generality_crew068_nearshore06y",
+   "added": "generality_crew068_nearshore06y_added",
+   "position_minus_berth": [
+    6.38,
+    6.99
+   ],
+   "seeds": 30,
+   "verdict": null
+  },
+  {
+   "entry": 62,
+   "yard": "crew068",
+   "treatment": "nearshore06y",
+   "waves": "nearshore",
+   "limit_m": 0.6,
+   "whole_years": true,
+   "berths": 3,
+   "open_days_pct": 11.8,
+   "wait_days": 27.8,
+   "rho": 0.55,
+   "predicted": "slipway",
+   "base": "generality_crew068_nearshore06y",
+   "added": "generality_crew068_nearshore06y_added",
+   "position_minus_berth": [
+    -25.22,
+    6.09
+   ],
+   "seeds": 30,
+   "verdict": "holds"
+  },
+  {
+   "entry": 62,
+   "yard": "crew068",
+   "treatment": "offshore075y",
+   "waves": "offshore",
+   "limit_m": 0.75,
+   "whole_years": true,
+   "berths": 2,
+   "open_days_pct": 3.4,
+   "wait_days": 66.1,
+   "rho": 1.38,
+   "predicted": "berth",
+   "base": "generality_crew068_offshore075y",
+   "added": "generality_crew068_offshore075y_added",
+   "position_minus_berth": [
+    85.32,
+    14.14
+   ],
+   "seeds": 30,
+   "verdict": "holds"
+  },
+  {
+   "entry": 62,
+   "yard": "crew068",
+   "treatment": "offshore075y",
+   "waves": "offshore",
+   "limit_m": 0.75,
+   "whole_years": true,
+   "berths": 3,
+   "open_days_pct": 3.4,
+   "wait_days": 66.1,
+   "rho": 0.92,
+   "predicted": "open",
+   "base": "generality_crew068_offshore075y",
+   "added": "generality_crew068_offshore075y_added",
+   "position_minus_berth": [
+    14.68,
+    10.35
+   ],
+   "seeds": 30,
+   "verdict": null
+  }
+ ],
+ "summary": {
+  "61": {
+   "comparisons": 12,
+   "predicted": 6,
+   "holds": 6,
+   "fails": 0,
+   "undecided": 0
+  },
+  "62": {
+   "comparisons": 12,
+   "predicted": 8,
+   "holds": 8,
+   "fails": 0,
+   "undecided": 0
+  }
+ }
+}

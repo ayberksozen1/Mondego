@@ -1,0 +1,22 @@
+{
+  "name": "2 slipway positions, offshore waves, sea-trial limit 1.8 m, whole reanalysis years (entry 55)",
+  "ruleset": "simulation",
+  "opening_cash_eur": 1000000000,
+  "source": "As seasonal_metocean_waves_hourly_limit075.json, with this limit and weather sequence (PROTOCOL.md, entry 55)",
+  "horizon_days": 6000,
+  "environment_policy": "restoration",
+  "environmental_inspections": false,
+  "weather_model": "seasonal",
+  "metocean_rules": true,
+  "wave_record": "experiments/data/figueira_waves.csv",
+  "workshops": {
+    "fabrication": 2
+  },
+  "wave_record_hourly": "experiments/data/figueira_waves_hourly.csv.gz",
+  "trial_window_hours": 4,
+  "trial_wave_limit_m": 1.8,
+  "rules": [
+    "edd"
+  ],
+  "weather_sequence": "historical_years"
+}
